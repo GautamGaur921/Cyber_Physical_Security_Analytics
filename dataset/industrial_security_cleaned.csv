@@ -1,0 +1,1001 @@
+Incident_ID,Industry_Type,Attack_Type,Network_Traffic_Anomaly,Failed_Login_Attempts,System_Vulnerability_Score,Physical_Security_Breach,Response_Time_Minutes,System_Availability,Security_Patch_Status,Incident_Status,Threat_Level
+1,Transportation,Phishing,26,5,30,1,1.2634691738902877,99.77310169469614,Outdated,Under Investigation,Low
+2,Transportation,Equipment Tampering,21,7,63,0,41.19183781205142,74.15112128756542,Outdated,Open,Medium
+3,Water Treatment,DDoS,43,4,54,0,42.801654333206784,62.36109321431363,Updated,Open,Medium
+4,Manufacturing,Phishing,15,6,78,0,6.304143136547717,79.60419745032237,Outdated,Open,Low
+5,Transportation,Equipment Tampering,1,10,64,0,49.03020894095001,62.96700416390014,Outdated,Under Investigation,Medium
+6,Transportation,Phishing,15,4,26,0,34.17986331947668,97.38648888780844,Critical,Open,Low
+7,Power Plant,Malware,89,3,66,0,11.8922509976192,88.88883360813291,Outdated,Resolved,Medium
+8,Transportation,Phishing,67,9,10,0,47.972389884911664,72.09260587085657,Critical,Open,Medium
+9,Water Treatment,Phishing,67,4,32,0,34.53761478307909,67.45805778752496,Updated,Open,Medium
+10,Oil and Gas,DDoS,32,4,39,1,1.1110133836216067,71.71209948177608,Outdated,Under Investigation,Medium
+11,Water Treatment,DDoS,94,4,6,0,56.93211196210939,82.06124536139971,Critical,Open,Medium
+12,Power Plant,Equipment Tampering,64,3,96,0,2.865044881832958,68.97653978621679,Outdated,Under Investigation,Medium
+13,Water Treatment,Malware,75,5,45,0,39.17135559450208,70.81465378259206,Outdated,Open,Medium
+14,Transportation,Phishing,60,2,53,1,26.862339432329893,62.53903391766841,Critical,Under Investigation,High
+15,Transportation,Malware,61,8,8,0,23.88690575930943,75.81414679188921,Outdated,Resolved,Low
+16,Water Treatment,DDoS,52,3,96,0,57.56902705899553,80.06123809819397,Critical,Open,High
+17,Oil and Gas,Malware,87,10,38,1,42.65646637222412,77.93587737396786,Outdated,Open,High
+18,Water Treatment,Unauthorized Access,5,6,96,1,44.355839408101616,60.76810101448879,Updated,Open,High
+19,Transportation,Phishing,11,9,18,0,49.3658973437656,68.81490108264379,Outdated,Open,Low
+20,Water Treatment,Unauthorized Access,84,8,54,0,2.1048533628555544,71.2350059397611,Updated,Under Investigation,Medium
+21,Oil and Gas,Equipment Tampering,9,5,12,1,47.38614580134067,73.90600674268597,Critical,Open,Medium
+22,Power Plant,Unauthorized Access,76,2,67,0,22.7478004144087,74.28697337750701,Outdated,Under Investigation,Medium
+23,Oil and Gas,Malware,10,1,31,0,20.645868390436977,71.35997865316676,Updated,Resolved,Low
+24,Transportation,Malware,36,3,41,0,48.58879543874265,84.0087957518994,Updated,Open,Low
+25,Transportation,Equipment Tampering,24,7,96,0,43.9340890650476,94.59681485707448,Outdated,Open,High
+26,Power Plant,DDoS,24,5,91,0,34.17322651159625,74.09467643263741,Critical,Resolved,Medium
+27,Transportation,Unauthorized Access,42,3,10,0,36.5743774833584,72.1633568856733,Critical,Under Investigation,Low
+28,Oil and Gas,Unauthorized Access,41,9,1,0,8.322854369093081,81.96561862353957,Critical,Under Investigation,Low
+29,Oil and Gas,DDoS,38,6,48,1,3.617341662918169,78.08849406604816,Updated,Resolved,Medium
+30,Power Plant,DDoS,35,4,89,0,6.833942362245098,85.94898446485679,Updated,Open,Medium
+31,Transportation,DDoS,4,3,69,0,54.72752330433006,93.52124587886271,Outdated,Open,Low
+32,Oil and Gas,Malware,37,3,97,0,25.267548588905107,88.49211626026565,Outdated,Under Investigation,Medium
+33,Water Treatment,DDoS,21,4,18,0,6.957432003213271,68.17359147558571,Updated,Open,Low
+34,Water Treatment,DDoS,65,7,74,1,34.46787939795153,63.25149383362093,Updated,Under Investigation,High
+35,Oil and Gas,Phishing,64,5,7,0,52.21378166944432,77.45417824546674,Updated,Resolved,Medium
+36,Manufacturing,DDoS,10,5,90,0,24.431808682127336,90.455846783348,Updated,Under Investigation,Medium
+37,Transportation,Phishing,93,8,76,0,43.63110050489924,89.46206507600229,Critical,Resolved,High
+38,Power Plant,DDoS,9,3,43,1,47.35287986055737,71.50759149994532,Outdated,Resolved,Medium
+39,Power Plant,Unauthorized Access,0,5,23,1,10.989936252192471,86.51979415710915,Critical,Open,Low
+40,Oil and Gas,Equipment Tampering,56,5,74,0,46.68201962937615,77.91174567642523,Outdated,Under Investigation,High
+41,Manufacturing,DDoS,97,3,40,0,6.635391053660052,66.8356926806122,Outdated,Under Investigation,Medium
+42,Manufacturing,Unauthorized Access,59,2,82,0,15.65892133663514,60.43546132611871,Critical,Resolved,Medium
+43,Water Treatment,DDoS,94,2,94,0,53.15942270396901,79.37616722216573,Outdated,Resolved,High
+44,Water Treatment,Phishing,52,6,86,0,25.14251474808158,70.30057591293632,Updated,Resolved,High
+45,Oil and Gas,Phishing,34,5,2,1,13.651837110647246,76.60475897184773,Outdated,Under Investigation,Low
+46,Oil and Gas,Malware,40,9,3,0,36.20581723282276,96.95120372848058,Outdated,Under Investigation,Low
+47,Manufacturing,Phishing,3,4,96,0,47.362357835774695,85.99958782218832,Updated,Under Investigation,Medium
+48,Transportation,Phishing,55,8,76,0,46.39077362473125,98.51072652442856,Updated,Resolved,High
+49,Oil and Gas,Malware,1,8,27,0,19.717237226849768,87.57065280430274,Critical,Open,Low
+50,Transportation,Phishing,72,3,85,0,27.199441721395328,88.05644149231235,Outdated,Under Investigation,High
+51,Oil and Gas,Equipment Tampering,52,1,37,1,7.037786033511707,66.14560834432457,Updated,Under Investigation,Medium
+52,Water Treatment,DDoS,59,4,97,1,37.08590744866802,60.011296175673735,Outdated,Resolved,High
+53,Transportation,Malware,39,2,34,0,57.99552500457292,63.86269370276853,Updated,Under Investigation,Low
+54,Water Treatment,Malware,49,7,3,0,56.22552324038935,61.79843768805704,Outdated,Under Investigation,Low
+55,Transportation,Unauthorized Access,92,4,96,1,35.49225824696443,66.9411609070676,Updated,Resolved,High
+56,Water Treatment,Phishing,19,5,35,1,33.27821756399977,81.9213652269776,Outdated,Open,Medium
+57,Oil and Gas,Phishing,50,2,87,0,6.052441286559823,64.55426077962349,Critical,Under Investigation,Medium
+58,Transportation,Equipment Tampering,55,0,91,0,37.06269386690576,60.64506250222965,Critical,Open,Medium
+59,Water Treatment,Phishing,47,6,10,0,18.680107914205827,88.91120379634027,Updated,Resolved,Low
+60,Transportation,Unauthorized Access,33,4,11,0,40.56433571966167,60.22790870170237,Critical,Under Investigation,Low
+61,Manufacturing,Malware,47,5,36,0,4.202737368605975,91.09970718184849,Updated,Open,Low
+62,Transportation,Unauthorized Access,9,7,40,0,8.831738295596713,93.43639093391032,Outdated,Resolved,Low
+63,Manufacturing,DDoS,32,4,86,0,50.54595209484498,79.40543168943485,Updated,Open,Medium
+64,Water Treatment,Unauthorized Access,80,5,30,0,39.726621330704,90.05504482276294,Updated,Resolved,Medium
+65,Oil and Gas,Equipment Tampering,21,0,91,0,6.443202839551031,95.2451495364382,Outdated,Under Investigation,Low
+66,Power Plant,DDoS,75,3,74,0,35.47884290746475,90.077727487101,Updated,Open,High
+67,Manufacturing,Phishing,93,5,30,0,19.095827775865345,61.19636350508191,Critical,Under Investigation,Medium
+68,Power Plant,Equipment Tampering,99,3,67,1,42.61369042913915,85.20486074128699,Outdated,Open,High
+69,Manufacturing,Equipment Tampering,15,7,89,1,34.60881693364208,85.01276962202508,Outdated,Under Investigation,High
+70,Water Treatment,Equipment Tampering,26,3,2,1,48.01236896384477,69.080375701376,Critical,Under Investigation,Medium
+71,Water Treatment,Equipment Tampering,31,7,40,1,27.88044690856943,98.98926056541596,Critical,Under Investigation,High
+72,Power Plant,DDoS,47,6,28,0,50.51381451784685,68.59408258125158,Updated,Resolved,Medium
+73,Power Plant,Malware,23,3,46,0,40.088557259264704,99.23318548990966,Critical,Under Investigation,Low
+74,Transportation,Equipment Tampering,69,6,1,0,32.310074086246004,94.2471395674857,Critical,Resolved,Low
+75,Oil and Gas,Malware,27,3,7,1,26.085551519928583,93.34864922360684,Critical,Open,Low
+76,Power Plant,Equipment Tampering,45,4,66,0,53.33986065642456,62.21596953982815,Updated,Open,Medium
+77,Oil and Gas,Malware,25,4,17,0,35.07967198629717,66.54882984109528,Updated,Open,Low
+78,Manufacturing,Unauthorized Access,13,6,12,0,31.4786285386152,91.40982170814569,Updated,Resolved,Low
+79,Power Plant,Equipment Tampering,25,2,1,0,17.54228755793711,74.01028676192843,Updated,Open,Low
+80,Power Plant,Phishing,99,2,55,0,6.909915283947433,68.09724249561539,Critical,Open,Medium
+81,Power Plant,Unauthorized Access,57,2,42,0,27.82606113924624,81.1696319077351,Updated,Open,Low
+82,Water Treatment,Phishing,33,2,51,1,9.062883411125206,70.49152708468647,Outdated,Under Investigation,Medium
+83,Oil and Gas,DDoS,78,4,5,0,46.16670271392187,61.18791656938591,Updated,Open,Medium
+84,Manufacturing,Unauthorized Access,79,10,93,0,10.91063343322554,63.86383429790143,Critical,Open,High
+85,Manufacturing,Malware,39,2,73,0,56.47808697054803,98.23903371523136,Updated,Open,Medium
+86,Manufacturing,Malware,96,3,87,1,38.23092453351424,86.1843792008662,Updated,Resolved,High
+87,Transportation,Phishing,64,6,55,1,11.83394932369905,95.9488520473122,Outdated,Open,High
+88,Transportation,Malware,61,9,20,0,33.08106837645719,79.11751840904006,Outdated,Resolved,Medium
+89,Water Treatment,Equipment Tampering,61,6,53,0,2.2065809741309432,64.77356015697228,Updated,Under Investigation,Medium
+90,Manufacturing,Unauthorized Access,67,1,91,1,52.5667332046328,90.09046111285978,Critical,Resolved,High
+91,Power Plant,DDoS,79,4,14,1,44.94019539331439,73.632827483406,Critical,Resolved,High
+92,Oil and Gas,Phishing,13,4,76,0,19.92350792674787,65.28508543702485,Outdated,Open,Low
+93,Transportation,Equipment Tampering,38,3,42,0,57.08982260637023,68.82575390167126,Outdated,Under Investigation,Medium
+94,Power Plant,Phishing,75,2,16,0,35.16198202420673,76.90776644689859,Outdated,Resolved,Low
+95,Water Treatment,Equipment Tampering,83,7,38,0,39.47042931677949,76.5249957934846,Critical,Open,High
+96,Water Treatment,DDoS,42,5,25,0,18.210096996348657,99.14608917966036,Updated,Open,Low
+97,Water Treatment,DDoS,50,2,27,0,18.09135206592857,98.95566495190734,Critical,Resolved,Low
+98,Power Plant,Unauthorized Access,32,4,13,1,58.073219451728136,98.71886014711362,Updated,Open,Medium
+99,Transportation,DDoS,3,0,45,1,34.10075996284069,63.65718012894855,Critical,Under Investigation,Low
+100,Transportation,Unauthorized Access,60,4,4,0,55.90059559270003,68.36553336528628,Updated,Under Investigation,Low
+101,Oil and Gas,Phishing,11,7,45,1,51.00176039501075,92.08171074370932,Critical,Resolved,High
+102,Transportation,Unauthorized Access,5,3,29,0,31.9193433101079,87.35000622991329,Critical,Open,Low
+103,Manufacturing,Malware,85,5,40,1,28.137379450429712,70.8593091998545,Outdated,Open,High
+104,Manufacturing,Equipment Tampering,20,5,57,0,32.608212576407055,91.02639432902286,Updated,Under Investigation,Low
+105,Power Plant,DDoS,59,6,2,1,12.115894477103716,64.34487490058605,Updated,Open,Medium
+106,Power Plant,Unauthorized Access,39,5,8,1,40.84896886537896,87.44362002777183,Critical,Resolved,Medium
+107,Transportation,Equipment Tampering,36,8,65,1,43.98843538803027,96.69055167651813,Critical,Open,High
+108,Oil and Gas,Equipment Tampering,100,5,68,0,52.1160818530416,64.86644896868427,Outdated,Open,High
+109,Manufacturing,Unauthorized Access,2,3,82,0,21.871378165226968,79.02658605553627,Updated,Under Investigation,Low
+110,Manufacturing,DDoS,49,7,13,0,41.83899277198013,92.6643936129729,Updated,Under Investigation,Low
+111,Power Plant,Malware,70,3,16,0,22.7746634150075,72.52355731920726,Critical,Resolved,Low
+112,Power Plant,DDoS,51,7,75,0,31.04428116463859,71.46508581155446,Updated,Under Investigation,High
+113,Oil and Gas,DDoS,89,8,71,0,13.82500227440762,98.08016092375446,Critical,Resolved,High
+114,Manufacturing,Malware,9,5,72,0,6.401251224176416,96.66985740773065,Outdated,Under Investigation,Low
+115,Manufacturing,DDoS,10,1,18,0,52.540716850681854,66.68937972079844,Outdated,Resolved,Low
+116,Power Plant,Unauthorized Access,37,5,81,0,12.220114555129175,77.82891601932045,Critical,Open,Medium
+117,Manufacturing,Malware,47,7,17,1,4.678954698354352,77.04542197586997,Critical,Resolved,Medium
+118,Transportation,DDoS,59,7,83,0,35.802308543385365,88.96781468880646,Outdated,Under Investigation,High
+119,Water Treatment,Malware,42,10,25,0,22.373416613292807,82.43871348698323,Outdated,Resolved,Low
+120,Power Plant,Malware,59,10,76,0,24.92173299191756,90.36909067223114,Outdated,Resolved,High
+121,Manufacturing,Malware,83,7,73,0,49.57323724027208,92.63547115620952,Outdated,Open,High
+122,Transportation,DDoS,68,4,25,0,36.21391591880757,68.40048405223291,Updated,Open,Medium
+123,Transportation,Malware,11,5,73,0,13.03232021521787,92.34575475478223,Updated,Under Investigation,Low
+124,Water Treatment,Phishing,79,2,28,0,54.371987354168574,77.79647987784539,Critical,Resolved,Medium
+125,Manufacturing,DDoS,5,9,43,0,10.806996386976866,81.34695637236328,Critical,Resolved,Low
+126,Transportation,Equipment Tampering,94,12,55,0,22.48414226596819,85.50415856373705,Critical,Resolved,High
+127,Power Plant,Phishing,7,5,73,0,29.191287734676973,73.16023664001784,Outdated,Under Investigation,Low
+128,Manufacturing,Equipment Tampering,23,3,70,0,33.38272741965435,68.22730308910104,Critical,Open,Low
+129,Oil and Gas,Phishing,80,6,46,0,26.91511311078941,85.79115075554165,Updated,Open,Medium
+130,Manufacturing,Equipment Tampering,16,5,78,0,53.64332601546332,71.37448259301665,Updated,Under Investigation,Medium
+131,Oil and Gas,Phishing,14,7,81,1,51.56737637802618,82.45740395645669,Updated,Open,High
+132,Oil and Gas,Equipment Tampering,29,5,51,0,56.13759579880047,74.20389501106241,Updated,Resolved,Medium
+133,Power Plant,Phishing,34,3,68,0,52.44403238414204,63.82121071714731,Critical,Resolved,Medium
+134,Oil and Gas,Equipment Tampering,84,5,23,0,11.183503749013228,60.09001900269623,Critical,Under Investigation,Low
+135,Water Treatment,DDoS,69,4,96,0,49.92543886764277,70.6185272576942,Updated,Under Investigation,High
+136,Water Treatment,Equipment Tampering,43,6,34,0,57.92808193835397,96.31092344349524,Critical,Under Investigation,Medium
+137,Manufacturing,DDoS,23,9,18,0,27.893417336596787,91.67836014286348,Updated,Resolved,Low
+138,Manufacturing,DDoS,92,3,96,1,33.253595055553646,92.21212076463516,Outdated,Under Investigation,High
+139,Oil and Gas,DDoS,21,3,66,0,28.6514613063132,86.78382010660202,Outdated,Resolved,Low
+140,Manufacturing,Phishing,52,4,16,0,25.96980698717252,78.95297144172186,Outdated,Resolved,Low
+141,Transportation,Equipment Tampering,41,5,19,1,23.617009954341604,95.66782412567336,Critical,Under Investigation,Medium
+142,Water Treatment,Phishing,0,10,74,0,14.022490167269906,76.79233751154297,Updated,Resolved,Low
+143,Transportation,Malware,24,4,56,0,14.020123007356938,94.34768012312804,Updated,Open,Low
+144,Manufacturing,DDoS,20,3,49,1,6.341461466436657,79.37526631180384,Outdated,Under Investigation,Medium
+145,Manufacturing,Phishing,88,5,58,0,15.981813399799258,90.7283146948673,Outdated,Open,Medium
+146,Water Treatment,Malware,72,5,48,0,55.739038567156754,85.80913942822932,Critical,Under Investigation,High
+147,Water Treatment,Equipment Tampering,67,9,12,0,28.750061990126973,79.51286684996643,Critical,Resolved,Medium
+148,Manufacturing,DDoS,34,11,26,0,38.68526472361795,78.20455978765085,Updated,Open,Medium
+149,Water Treatment,Malware,79,8,93,0,23.02655684766752,70.62383305825914,Outdated,Resolved,High
+150,Transportation,Malware,73,5,66,1,20.985176967671126,81.87353197250204,Updated,Resolved,High
+151,Manufacturing,Equipment Tampering,27,3,71,0,24.989974169050445,74.49871759597195,Outdated,Under Investigation,Low
+152,Transportation,Phishing,32,7,60,0,39.11268352666404,84.6893851354097,Outdated,Resolved,Medium
+153,Power Plant,Phishing,75,4,41,0,12.883910971119704,83.16711817132015,Outdated,Resolved,Medium
+154,Transportation,Unauthorized Access,26,6,40,0,46.45131684038563,94.51175459097784,Outdated,Under Investigation,Low
+155,Manufacturing,Equipment Tampering,75,4,13,0,34.264318673381496,95.35295794159596,Critical,Under Investigation,Low
+156,Oil and Gas,Malware,37,3,72,0,7.82025503836172,61.86131476985085,Updated,Under Investigation,Low
+157,Power Plant,Unauthorized Access,9,4,50,1,13.461817050519468,98.41443919082064,Critical,Open,Medium
+158,Water Treatment,DDoS,32,4,72,0,17.887787509606913,82.69749518151677,Critical,Under Investigation,Low
+159,Oil and Gas,Unauthorized Access,25,8,55,1,36.36877003295275,92.58371116532804,Updated,Open,High
+160,Water Treatment,Unauthorized Access,92,5,92,0,22.92399126952066,77.45777345871235,Critical,Under Investigation,High
+161,Oil and Gas,Equipment Tampering,68,5,88,1,26.045810864067462,78.16351427593113,Critical,Under Investigation,High
+162,Power Plant,Equipment Tampering,1,3,58,1,9.798266112146797,65.95096420074661,Updated,Resolved,Low
+163,Power Plant,Unauthorized Access,65,5,10,0,49.72773760958461,77.29694294901351,Critical,Resolved,Medium
+164,Transportation,Malware,75,2,50,1,34.542879649329464,82.67014824070793,Updated,Resolved,High
+165,Power Plant,Malware,16,3,46,0,13.390517111350457,97.39852509956864,Outdated,Open,Low
+166,Oil and Gas,Equipment Tampering,24,2,77,0,3.91791887700142,64.16540635443856,Critical,Resolved,Low
+167,Manufacturing,Unauthorized Access,44,9,74,1,7.087083219176614,65.95319273255143,Updated,Under Investigation,High
+168,Oil and Gas,Phishing,30,4,24,0,8.172755177870146,65.01650392194644,Outdated,Resolved,Low
+169,Power Plant,Unauthorized Access,80,5,51,1,7.217597884238613,62.45010458749186,Outdated,Resolved,High
+170,Manufacturing,DDoS,11,1,82,0,20.170008224186244,78.32144244068371,Outdated,Resolved,Low
+171,Power Plant,Unauthorized Access,31,6,70,1,16.290711668566892,65.45797042084597,Critical,Resolved,High
+172,Power Plant,Malware,31,2,30,0,30.08892290912517,79.34871453581931,Outdated,Under Investigation,Low
+173,Power Plant,Unauthorized Access,72,3,44,0,1.2011982870014537,75.23499418939382,Critical,Under Investigation,Low
+174,Oil and Gas,Malware,57,7,2,0,26.55117169141213,81.44217395651621,Critical,Under Investigation,Low
+175,Transportation,Phishing,23,6,70,0,27.304416903272053,66.21672265546304,Critical,Resolved,Medium
+176,Transportation,Phishing,92,5,72,1,12.233127919897262,72.78886198261561,Outdated,Resolved,High
+177,Manufacturing,Phishing,8,5,15,0,56.94392050528658,62.56957693528095,Outdated,Resolved,Low
+178,Transportation,Malware,8,8,84,1,30.69197487288082,66.20405050233612,Updated,Resolved,High
+179,Manufacturing,Phishing,73,6,40,1,55.83749732994304,75.95874097220658,Critical,Under Investigation,High
+180,Power Plant,Equipment Tampering,12,3,64,0,25.528052140096584,66.69880072287461,Outdated,Open,Low
+181,Power Plant,Equipment Tampering,71,2,85,1,40.00136917555424,83.44198319078643,Outdated,Open,High
+182,Water Treatment,DDoS,12,2,59,0,4.344731338966884,86.51396910998417,Updated,Resolved,Low
+183,Power Plant,Malware,54,4,84,0,31.291906131993485,85.78930647837117,Updated,Resolved,Medium
+184,Water Treatment,Equipment Tampering,53,5,71,0,23.8962123564303,60.51783963978144,Updated,Open,Medium
+185,Manufacturing,Malware,89,4,36,0,22.428169320238897,93.20039287333856,Outdated,Resolved,Medium
+186,Oil and Gas,Phishing,86,5,22,0,35.43544386888881,88.41283370675463,Updated,Open,Medium
+187,Oil and Gas,Unauthorized Access,35,4,7,0,54.51739566191573,90.9426583318565,Updated,Open,Low
+188,Power Plant,Unauthorized Access,90,5,53,0,47.26149526740393,87.64774836848962,Updated,Resolved,High
+189,Power Plant,DDoS,9,3,96,0,32.04020728554442,95.41536465163276,Outdated,Open,Medium
+190,Water Treatment,DDoS,71,12,95,1,8.263088760417507,78.5356771465905,Outdated,Resolved,High
+191,Power Plant,Unauthorized Access,100,5,45,0,4.967483931399503,74.18775341888596,Updated,Open,Medium
+192,Oil and Gas,Equipment Tampering,64,3,51,0,23.23343529096949,60.12644971209403,Critical,Open,Medium
+193,Oil and Gas,DDoS,86,5,36,0,30.500560024177123,68.87835107172629,Updated,Open,Medium
+194,Water Treatment,Phishing,47,3,88,0,46.65865588090176,84.42986447960118,Outdated,Open,High
+195,Water Treatment,Malware,82,11,7,0,57.51503173197824,63.503837973953495,Critical,Under Investigation,High
+196,Oil and Gas,Unauthorized Access,89,6,12,0,6.240203857909423,91.63302861497944,Outdated,Open,Low
+197,Water Treatment,DDoS,45,5,40,0,45.41384399276605,84.30202871199637,Updated,Under Investigation,Medium
+198,Oil and Gas,Malware,28,3,19,0,33.94703888042288,65.30004744048549,Outdated,Under Investigation,Low
+199,Transportation,Malware,95,4,91,0,22.37217740691712,92.54881639415608,Outdated,Open,High
+200,Power Plant,Unauthorized Access,11,9,46,0,44.46189003654197,91.32937919525406,Updated,Open,Medium
+201,Oil and Gas,Equipment Tampering,60,5,81,0,30.833517131733394,83.19910196644997,Critical,Open,High
+202,Water Treatment,Equipment Tampering,25,4,30,0,8.700950259608103,69.59105707441805,Updated,Under Investigation,Low
+203,Transportation,DDoS,6,5,42,0,24.072101684903245,75.92105973672629,Updated,Resolved,Low
+204,Oil and Gas,Equipment Tampering,73,6,31,0,4.114497040893397,82.7264943268681,Critical,Under Investigation,Low
+205,Manufacturing,Malware,35,5,57,0,39.62660690325336,98.2926904720792,Outdated,Under Investigation,Medium
+206,Transportation,DDoS,5,4,64,0,49.67459775500735,95.08710795889446,Critical,Resolved,Low
+207,Oil and Gas,Equipment Tampering,86,7,84,0,3.4059197652434543,83.17691879801176,Critical,Under Investigation,High
+208,Manufacturing,Unauthorized Access,31,8,87,1,57.55588068760818,69.10886420257495,Critical,Resolved,High
+209,Manufacturing,Malware,5,7,57,0,11.020063424501693,96.0001216289669,Updated,Open,Low
+210,Oil and Gas,Unauthorized Access,38,4,9,0,35.13045629000908,84.39979037857782,Outdated,Open,Low
+211,Transportation,Unauthorized Access,15,6,31,0,53.507691392392594,62.18646223599925,Updated,Under Investigation,Low
+212,Transportation,Equipment Tampering,38,3,88,0,12.174100398074197,97.27592152514391,Outdated,Open,Medium
+213,Transportation,Phishing,84,7,13,1,28.185288200463155,83.37912362803851,Outdated,Under Investigation,High
+214,Transportation,Phishing,11,1,23,1,29.09834392198581,62.53508174510786,Updated,Open,Low
+215,Water Treatment,Phishing,11,6,31,0,12.163658718525408,64.04941088419956,Critical,Resolved,Low
+216,Water Treatment,Malware,3,7,46,0,41.725034795802266,88.36602644211389,Updated,Resolved,Low
+217,Water Treatment,Malware,26,0,42,1,10.066410135597064,88.12525984924335,Updated,Resolved,Low
+218,Water Treatment,Malware,95,5,48,0,21.962097829444517,96.85491672091096,Outdated,Under Investigation,High
+219,Manufacturing,Equipment Tampering,14,4,61,0,28.37741525993271,78.87083815523894,Outdated,Under Investigation,Low
+220,Transportation,Unauthorized Access,13,2,4,1,10.480216542488062,62.64778219081141,Critical,Open,Low
+221,Water Treatment,DDoS,45,3,76,0,24.487871872562696,74.44822503900238,Critical,Open,Medium
+222,Water Treatment,Phishing,55,5,29,1,15.012401079164896,77.63082855689566,Outdated,Resolved,Medium
+223,Power Plant,Phishing,95,4,36,0,52.79142113400994,66.02567641211589,Critical,Under Investigation,High
+224,Power Plant,DDoS,24,2,78,0,50.47148956937817,92.3981494044989,Critical,Resolved,Medium
+225,Water Treatment,Phishing,100,5,32,0,37.66328782245774,79.17449168761436,Updated,Open,High
+226,Oil and Gas,Phishing,1,12,93,0,46.49950364695613,71.62552812458776,Outdated,Open,High
+227,Oil and Gas,DDoS,81,5,34,1,14.822094840671312,78.14666671285673,Updated,Open,High
+228,Oil and Gas,Equipment Tampering,89,6,86,0,56.74526044986519,96.03981416183862,Updated,Open,High
+229,Oil and Gas,Malware,6,6,4,1,43.21741578054553,78.44077625981713,Updated,Open,Low
+230,Water Treatment,DDoS,89,2,60,0,8.223786715092254,68.28834290306646,Outdated,Open,Medium
+231,Water Treatment,DDoS,35,2,22,0,8.336205094105043,88.79979470072384,Updated,Resolved,Low
+232,Power Plant,Unauthorized Access,38,4,19,1,18.257203517220383,82.83345955557061,Outdated,Open,Medium
+233,Transportation,Equipment Tampering,68,6,74,0,4.35892990459086,77.30990117058454,Outdated,Open,Medium
+234,Oil and Gas,Phishing,83,3,10,1,33.80514618250476,91.24735733383052,Critical,Under Investigation,High
+235,Oil and Gas,Equipment Tampering,1,7,29,0,33.80669045550278,78.750744191942,Outdated,Resolved,Low
+236,Manufacturing,Equipment Tampering,26,8,61,0,53.79724327438782,81.95341455119956,Critical,Under Investigation,Medium
+237,Manufacturing,Malware,10,4,66,0,47.70137007075606,76.88094383843622,Outdated,Resolved,Low
+238,Water Treatment,DDoS,47,5,74,0,55.15691961284251,93.33166071000392,Outdated,Under Investigation,High
+239,Transportation,Unauthorized Access,13,6,14,0,34.36362313276192,81.46610969099319,Critical,Open,Low
+240,Transportation,Equipment Tampering,31,8,84,1,45.6545018751721,87.09741802253603,Outdated,Open,High
+241,Transportation,Phishing,6,4,86,0,8.83679644223934,87.93082515013889,Outdated,Resolved,Low
+242,Power Plant,Unauthorized Access,62,2,46,0,35.656085561591766,88.78415049100545,Updated,Open,Medium
+243,Power Plant,Unauthorized Access,55,8,18,0,1.9151522595078392,96.16859206905217,Updated,Open,Low
+244,Oil and Gas,Unauthorized Access,76,5,14,0,47.7663869991494,81.29079726296965,Critical,Open,Medium
+245,Power Plant,Equipment Tampering,32,4,42,1,15.448352366321494,70.53252880461102,Outdated,Under Investigation,Medium
+246,Power Plant,Malware,77,10,51,1,32.420843536467146,63.2591667775787,Critical,Resolved,High
+247,Oil and Gas,Malware,93,3,44,0,58.12037361737551,62.86234088459387,Critical,Resolved,High
+248,Oil and Gas,Phishing,39,5,38,0,16.76728872091679,76.71710237222084,Outdated,Resolved,Low
+249,Water Treatment,Unauthorized Access,54,4,17,0,57.161172347796295,61.85519482315759,Updated,Under Investigation,Medium
+250,Power Plant,Malware,53,6,8,0,36.43347430366647,86.97065720664398,Outdated,Resolved,Low
+251,Transportation,DDoS,89,6,82,0,49.49321748341777,92.59424401975288,Updated,Under Investigation,High
+252,Oil and Gas,Unauthorized Access,88,4,9,0,58.605985851303416,99.31846578907523,Critical,Open,Medium
+253,Power Plant,DDoS,35,3,54,0,19.0459477417294,84.92525825205759,Critical,Under Investigation,Low
+254,Power Plant,DDoS,26,2,72,1,36.824638246086685,72.91148853229666,Critical,Open,High
+255,Manufacturing,Unauthorized Access,53,3,33,0,11.735378511660878,71.9356758031552,Updated,Open,Low
+256,Water Treatment,Equipment Tampering,45,7,94,1,48.31492247791636,88.16032505829155,Outdated,Under Investigation,High
+257,Oil and Gas,Malware,80,7,8,0,48.61653850436455,71.95222429501881,Updated,Open,Medium
+258,Manufacturing,DDoS,43,3,88,0,28.78962329417147,87.114028843468,Critical,Open,Medium
+259,Oil and Gas,Unauthorized Access,9,3,33,1,36.13414813044725,77.264405549001,Updated,Open,Medium
+260,Transportation,Malware,47,4,86,0,23.33569934834189,90.17713481303718,Updated,Open,Medium
+261,Manufacturing,Equipment Tampering,92,5,85,0,39.02046595180305,71.19880653388111,Critical,Resolved,High
+262,Power Plant,DDoS,44,10,28,0,40.35490563723185,61.88821840969073,Updated,Resolved,Medium
+263,Water Treatment,Unauthorized Access,99,6,47,0,23.132741214434645,87.73364826608258,Critical,Under Investigation,High
+264,Manufacturing,Malware,83,8,17,1,46.28371664347276,86.28528889926896,Critical,Open,High
+265,Oil and Gas,DDoS,54,7,43,0,19.15273541851697,99.43949791920512,Critical,Under Investigation,Medium
+266,Water Treatment,Unauthorized Access,65,4,6,0,49.62385074063456,76.27826284013315,Critical,Under Investigation,Low
+267,Manufacturing,Equipment Tampering,67,5,4,0,17.454176981388482,91.74775111748914,Outdated,Under Investigation,Low
+268,Transportation,Malware,18,3,95,1,12.44543103314209,92.72342833659968,Updated,Under Investigation,High
+269,Power Plant,Malware,13,2,45,1,42.9572832065919,80.0865508867436,Updated,Open,Medium
+270,Oil and Gas,DDoS,24,6,26,0,25.682970572512936,69.83600492421857,Updated,Open,Low
+271,Manufacturing,Phishing,5,5,82,0,56.640915295854015,60.32153215350771,Outdated,Open,Medium
+272,Power Plant,DDoS,13,2,98,0,56.261998220607154,74.1218135316628,Updated,Open,Medium
+273,Transportation,DDoS,0,6,28,0,36.34956770256993,91.39609141580016,Critical,Resolved,Low
+274,Power Plant,Malware,0,7,48,0,51.55975339284412,61.00072251767156,Outdated,Resolved,Low
+275,Power Plant,Equipment Tampering,87,9,25,1,41.537054779423165,95.65977632191264,Critical,Open,High
+276,Oil and Gas,Equipment Tampering,85,8,17,0,17.11209888526502,65.22116630750492,Critical,Open,Medium
+277,Power Plant,Phishing,44,5,70,0,16.651599634198178,74.00671043400595,Critical,Under Investigation,Medium
+278,Oil and Gas,Malware,85,2,8,1,49.05797947094139,82.63821104477708,Updated,Open,High
+279,Manufacturing,Equipment Tampering,29,7,65,1,19.471261933094866,83.89511817742336,Outdated,Under Investigation,High
+280,Transportation,Equipment Tampering,65,8,17,1,46.1217202544248,95.3028038253671,Updated,Open,High
+281,Power Plant,Malware,8,6,10,0,41.36055127585774,67.39922963375207,Outdated,Under Investigation,Low
+282,Water Treatment,Phishing,54,5,52,0,43.10204635607078,72.1797855601402,Updated,Under Investigation,Medium
+283,Water Treatment,DDoS,5,3,74,0,7.47155105125281,71.79828828392618,Updated,Resolved,Low
+284,Manufacturing,DDoS,73,6,49,1,20.74134457591316,80.1842506817321,Updated,Resolved,High
+285,Power Plant,Malware,94,3,29,0,40.44370247538444,68.54954703002082,Updated,Under Investigation,Medium
+286,Transportation,Unauthorized Access,61,7,23,0,59.76098569538559,69.10304139479223,Outdated,Resolved,Medium
+287,Power Plant,Unauthorized Access,77,1,44,0,57.12231952277223,90.20326028898552,Outdated,Under Investigation,Medium
+288,Power Plant,Equipment Tampering,11,2,3,0,58.91125679311202,99.44699908008516,Critical,Open,Low
+289,Oil and Gas,Unauthorized Access,3,11,91,0,54.78914126591177,96.1219748368492,Critical,Under Investigation,High
+290,Water Treatment,Malware,83,1,91,0,57.94230884644982,75.00297229190512,Updated,Open,High
+291,Oil and Gas,Malware,38,4,67,1,52.75811434391346,86.84246086399156,Updated,Resolved,High
+292,Transportation,Malware,80,3,7,1,41.14457709070957,62.263184579816766,Outdated,Resolved,High
+293,Water Treatment,Equipment Tampering,100,4,40,0,46.28792252430192,72.10143042786882,Critical,Resolved,High
+294,Manufacturing,DDoS,50,7,37,0,9.511624313264882,70.56036360589144,Critical,Open,Low
+295,Power Plant,Equipment Tampering,49,6,50,0,30.825894481607143,70.5479757765608,Updated,Resolved,Medium
+296,Oil and Gas,Malware,62,5,56,1,25.197750942729925,67.30209815555037,Updated,Open,High
+297,Water Treatment,DDoS,76,3,36,0,15.123362831878092,88.13290892329316,Updated,Open,Low
+298,Manufacturing,Equipment Tampering,29,5,19,0,50.36278764082182,70.48864714140001,Outdated,Open,Low
+299,Oil and Gas,DDoS,31,1,5,0,30.009860582318677,73.05349665769437,Critical,Resolved,Low
+300,Manufacturing,Phishing,38,6,80,1,32.75884653977042,83.77157134892934,Updated,Open,High
+301,Oil and Gas,DDoS,83,4,26,0,7.271724518572241,91.29930837521184,Outdated,Open,Low
+302,Oil and Gas,DDoS,41,4,87,0,37.47283092602137,69.95238766701085,Critical,Open,Medium
+303,Transportation,Equipment Tampering,26,3,88,0,50.234209666847576,86.78450667256851,Updated,Open,Medium
+304,Oil and Gas,Phishing,77,6,29,0,27.55713289599404,61.04697924509853,Updated,Open,Medium
+305,Water Treatment,DDoS,9,5,64,0,57.9895283977731,81.90760134895861,Outdated,Resolved,Medium
+306,Manufacturing,Malware,29,5,14,0,52.89699931970876,67.37935353151317,Critical,Resolved,Low
+307,Water Treatment,Equipment Tampering,77,3,67,0,3.673869809077582,71.61121328316901,Outdated,Resolved,Medium
+308,Water Treatment,Phishing,27,5,34,1,24.127062796404555,95.73414954732483,Outdated,Under Investigation,Medium
+309,Transportation,Malware,9,4,56,0,16.346396055698545,78.697532288802,Updated,Open,Low
+310,Transportation,Malware,44,5,32,0,16.465483695181675,60.9246711471311,Outdated,Resolved,Low
+311,Oil and Gas,Malware,11,3,86,0,13.459098465008491,95.54876719925385,Outdated,Under Investigation,Low
+312,Manufacturing,DDoS,19,3,9,1,5.859060126577226,67.08966393375225,Updated,Resolved,Low
+313,Water Treatment,Malware,79,5,11,0,43.57588291497955,60.89377729790846,Updated,Resolved,Medium
+314,Oil and Gas,Malware,80,8,57,0,23.11188067496237,72.31506198622873,Updated,Resolved,High
+315,Manufacturing,Unauthorized Access,49,4,22,1,19.973887131765544,93.55703412146026,Updated,Open,Medium
+316,Water Treatment,Malware,43,5,19,0,5.238755422891006,72.42797163693555,Critical,Open,Low
+317,Water Treatment,Equipment Tampering,72,2,60,1,17.70831525982283,87.9207613273641,Outdated,Resolved,High
+318,Water Treatment,Malware,58,3,60,0,26.4163612775145,99.2386537894772,Outdated,Open,Medium
+319,Water Treatment,Unauthorized Access,12,4,45,0,4.856794942773209,93.80616324709707,Outdated,Under Investigation,Low
+320,Power Plant,Malware,37,4,17,0,4.870333678780049,82.0606793977683,Critical,Under Investigation,Low
+321,Manufacturing,Unauthorized Access,41,3,79,1,6.988718622831732,73.31806128928535,Updated,Open,High
+322,Water Treatment,Unauthorized Access,59,5,55,1,58.83206301234874,83.74937509197746,Critical,Under Investigation,High
+323,Manufacturing,DDoS,2,4,50,0,22.076411855287624,71.06508653568525,Critical,Resolved,Low
+324,Water Treatment,Equipment Tampering,80,8,7,0,8.941341201496304,89.7410382033036,Updated,Resolved,Low
+325,Water Treatment,Unauthorized Access,83,4,19,0,8.710125258352399,67.37352639517626,Critical,Resolved,Low
+326,Oil and Gas,Unauthorized Access,24,5,56,0,49.18689088300097,75.06879973219604,Critical,Open,Medium
+327,Power Plant,Phishing,5,1,84,0,3.281996143582365,77.91634715541555,Critical,Open,Low
+328,Water Treatment,DDoS,17,4,60,0,36.15896090103657,83.50776637428831,Updated,Under Investigation,Low
+329,Transportation,Phishing,3,4,12,0,41.30445747097716,83.15714768698558,Updated,Resolved,Low
+330,Manufacturing,Equipment Tampering,98,4,20,0,29.69901634637976,97.4198292994788,Outdated,Under Investigation,Medium
+331,Manufacturing,Phishing,95,2,46,0,38.91957420504558,95.11480289583976,Updated,Open,Medium
+332,Water Treatment,Equipment Tampering,61,6,31,0,38.592528159653135,69.89392079499606,Updated,Open,Medium
+333,Power Plant,Unauthorized Access,10,2,12,1,25.355139540036717,68.42687368903655,Critical,Resolved,Low
+334,Oil and Gas,Malware,66,4,93,0,56.46953117224511,71.73629768648898,Updated,Open,High
+335,Water Treatment,DDoS,27,5,1,0,13.665615237524184,69.05549291278322,Outdated,Open,Low
+336,Power Plant,Equipment Tampering,24,5,55,0,58.13436217466262,99.88608914959958,Outdated,Under Investigation,Medium
+337,Power Plant,DDoS,78,7,30,1,18.95682940937692,78.25854949497081,Updated,Open,High
+338,Power Plant,Unauthorized Access,45,7,10,0,51.99294554795764,91.44332306164084,Critical,Under Investigation,Low
+339,Transportation,DDoS,69,5,44,0,30.0857237726018,90.44924326582073,Updated,Open,Medium
+340,Power Plant,Unauthorized Access,41,6,47,0,1.8286189099211247,91.83767483208769,Outdated,Open,Low
+341,Water Treatment,Equipment Tampering,45,3,33,0,21.97671647042926,77.35783100247143,Updated,Open,Low
+342,Power Plant,Malware,45,5,13,0,53.39494448214244,62.37650741680721,Critical,Resolved,Low
+343,Power Plant,Unauthorized Access,37,3,8,1,53.38072438218768,62.688920823720224,Critical,Resolved,Medium
+344,Water Treatment,Phishing,33,7,10,1,3.911139939121349,63.66939574906666,Updated,Under Investigation,Low
+345,Power Plant,Phishing,80,1,22,0,31.79299194307552,69.06489840272198,Critical,Under Investigation,Low
+346,Water Treatment,Unauthorized Access,47,8,13,0,39.92691069336504,63.68603739378322,Outdated,Under Investigation,Low
+347,Water Treatment,Equipment Tampering,76,3,35,1,41.980388853051615,65.12127824848753,Outdated,Resolved,High
+348,Water Treatment,Malware,53,0,94,0,47.4345006938103,70.3760411745975,Outdated,Open,High
+349,Transportation,Phishing,32,5,4,0,23.107080930161928,67.04833405283364,Outdated,Open,Low
+350,Oil and Gas,DDoS,66,4,86,0,52.25248633099001,80.73487759152545,Updated,Open,High
+351,Manufacturing,Equipment Tampering,39,4,17,1,36.90493539035504,85.69849571056152,Critical,Open,Medium
+352,Transportation,Malware,84,5,84,0,29.12733554936705,70.44382010876109,Outdated,Under Investigation,High
+353,Power Plant,Phishing,49,2,47,0,2.1547718235266817,79.22946878507696,Outdated,Open,Low
+354,Water Treatment,Phishing,35,3,77,0,17.501924290514147,91.97068273594935,Outdated,Resolved,Low
+355,Power Plant,Phishing,76,9,4,0,17.586299055598413,86.08247323125039,Outdated,Open,Low
+356,Water Treatment,Malware,33,7,74,0,14.352702292516453,61.44619821519351,Critical,Resolved,Medium
+357,Transportation,DDoS,75,6,100,0,15.702323338677148,80.5991351389918,Outdated,Under Investigation,High
+358,Transportation,Phishing,9,10,1,0,34.00596145058238,74.5691286855559,Outdated,Open,Low
+359,Manufacturing,DDoS,44,7,100,1,1.7477455228201522,98.23839993439827,Critical,Resolved,High
+360,Power Plant,Malware,87,5,27,0,36.93537771830184,68.98948989342516,Critical,Resolved,Medium
+361,Power Plant,Equipment Tampering,36,2,5,0,30.33320270082624,90.35496155988064,Critical,Resolved,Low
+362,Water Treatment,Equipment Tampering,40,5,26,0,57.32485206738438,68.95000511143961,Outdated,Resolved,Medium
+363,Power Plant,Unauthorized Access,95,8,48,0,26.80362472539171,94.17015080674643,Updated,Under Investigation,High
+364,Power Plant,DDoS,42,4,12,1,33.91303277797065,89.99065377797095,Outdated,Open,Medium
+365,Oil and Gas,DDoS,85,6,20,0,51.41931502665842,74.76123838248695,Critical,Resolved,Medium
+366,Power Plant,Equipment Tampering,96,4,92,1,59.18160010032997,84.22130983154403,Outdated,Resolved,High
+367,Manufacturing,Phishing,97,5,1,0,31.35653949892732,96.77704727167855,Updated,Resolved,Medium
+368,Power Plant,Equipment Tampering,34,4,37,0,52.61275413391205,78.70823593177496,Critical,Under Investigation,Low
+369,Oil and Gas,Unauthorized Access,40,9,18,1,43.18048883357063,91.23339671863523,Outdated,Under Investigation,High
+370,Water Treatment,Unauthorized Access,51,4,43,1,35.89079186218976,75.17874682824656,Outdated,Open,High
+371,Transportation,Equipment Tampering,81,4,62,0,15.84493619714276,87.4934223781366,Outdated,Resolved,Medium
+372,Water Treatment,Phishing,24,8,67,0,37.08928577043344,78.81880976494969,Outdated,Resolved,Medium
+373,Transportation,Malware,20,4,23,0,38.707893462463055,91.8633790904669,Updated,Open,Low
+374,Oil and Gas,Equipment Tampering,70,4,67,0,11.786299192139309,75.68337546214997,Critical,Open,Medium
+375,Transportation,Unauthorized Access,71,5,36,0,19.714841309006214,92.40939262086152,Outdated,Under Investigation,Medium
+376,Manufacturing,Malware,29,2,85,0,53.93462445774726,83.05114244638537,Outdated,Resolved,Medium
+377,Power Plant,Unauthorized Access,59,9,68,1,31.049535925678963,82.27759560550662,Outdated,Open,High
+378,Power Plant,Unauthorized Access,71,4,53,0,54.895954241137225,83.35357475677255,Critical,Open,High
+379,Oil and Gas,Phishing,30,4,87,0,17.065260457711464,73.7833225660628,Outdated,Open,Medium
+380,Transportation,Unauthorized Access,51,10,22,0,41.45132670245177,76.89555234094087,Updated,Resolved,Medium
+381,Transportation,Phishing,96,9,88,0,31.54460210962644,73.26595097136749,Updated,Resolved,High
+382,Power Plant,Phishing,30,7,9,0,32.00757842372171,98.19208938928732,Outdated,Under Investigation,Low
+383,Power Plant,Malware,28,3,75,1,35.78116614444918,75.88311447672407,Updated,Open,High
+384,Manufacturing,Unauthorized Access,44,8,50,1,44.97823327598249,65.01028561352078,Updated,Open,High
+385,Water Treatment,DDoS,30,8,42,0,49.87055310105214,99.61859599975496,Outdated,Under Investigation,Medium
+386,Water Treatment,Equipment Tampering,18,1,53,0,53.96166945347714,71.86992238423342,Critical,Under Investigation,Low
+387,Water Treatment,Phishing,98,12,66,0,32.21434819066451,98.12330219583332,Outdated,Under Investigation,High
+388,Manufacturing,DDoS,32,1,25,0,41.50552864308313,70.8733058342106,Critical,Resolved,Low
+389,Water Treatment,Phishing,29,4,14,0,56.627280299985806,69.55895965104185,Critical,Resolved,Low
+390,Oil and Gas,DDoS,28,4,51,1,18.125331384423653,70.63336309149952,Critical,Resolved,Medium
+391,Manufacturing,Unauthorized Access,67,4,46,0,42.278889169250576,91.4733648167816,Critical,Open,Medium
+392,Transportation,Unauthorized Access,82,6,84,0,35.63534252308185,63.42539162515051,Updated,Resolved,High
+393,Water Treatment,Equipment Tampering,70,4,92,0,5.670064140620777,72.9926607298887,Updated,Under Investigation,Medium
+394,Manufacturing,Phishing,16,3,30,0,40.723236277337286,82.79593864134628,Updated,Open,Low
+395,Water Treatment,Phishing,84,3,90,1,21.94078750475881,83.7675865110104,Outdated,Under Investigation,High
+396,Oil and Gas,Unauthorized Access,48,8,99,0,6.299897340065906,68.45479091453508,Critical,Under Investigation,High
+397,Oil and Gas,Phishing,57,6,48,0,41.671924073712304,83.311997972743,Outdated,Resolved,Medium
+398,Manufacturing,Malware,4,4,78,0,36.410739519975664,82.9023080048184,Critical,Resolved,Low
+399,Transportation,Equipment Tampering,90,3,72,0,27.56607653275052,93.85076709621654,Updated,Resolved,High
+400,Oil and Gas,Phishing,98,7,89,0,7.27750480817686,87.59390651264667,Critical,Under Investigation,High
+401,Manufacturing,Phishing,41,2,19,0,59.96005899110735,93.1384116093432,Updated,Open,Low
+402,Manufacturing,Unauthorized Access,38,5,36,0,54.40206202049298,97.03730007282162,Updated,Open,Medium
+403,Power Plant,Unauthorized Access,25,7,87,0,44.93671369323572,72.08196013542319,Updated,Resolved,High
+404,Power Plant,Malware,44,7,35,0,20.561675904115678,60.25275694079391,Outdated,Under Investigation,Low
+405,Water Treatment,Phishing,47,13,92,0,40.31294251771483,80.3786076742473,Critical,Under Investigation,High
+406,Power Plant,Equipment Tampering,33,3,23,0,50.57387855843281,89.61839015131288,Outdated,Open,Low
+407,Transportation,Malware,50,5,47,0,35.546799642078554,64.4331920114558,Updated,Resolved,Medium
+408,Power Plant,Unauthorized Access,60,4,80,0,15.781356436622673,71.45434001328465,Critical,Open,Medium
+409,Manufacturing,Phishing,16,6,80,1,33.42577637480258,86.80366897570848,Critical,Under Investigation,High
+410,Oil and Gas,Unauthorized Access,64,8,11,1,31.74668592755838,90.31787742223806,Outdated,Under Investigation,High
+411,Power Plant,Phishing,77,3,57,0,54.980754950098536,91.47258458512384,Critical,Resolved,High
+412,Power Plant,Unauthorized Access,82,1,61,1,28.7555577214504,73.19766496940811,Critical,Open,High
+413,Transportation,Phishing,76,2,44,0,57.8323856577112,88.38483111997846,Updated,Under Investigation,Medium
+414,Power Plant,Phishing,34,2,75,0,19.422410511672783,78.50897066995168,Outdated,Under Investigation,Low
+415,Transportation,Phishing,92,6,88,0,38.21358164829368,92.33996874165948,Critical,Under Investigation,High
+416,Oil and Gas,DDoS,10,6,87,0,40.681505225060654,97.53628971021976,Outdated,Under Investigation,Medium
+417,Transportation,Equipment Tampering,28,7,68,1,46.79498685139724,98.86792107904051,Critical,Under Investigation,High
+418,Water Treatment,Equipment Tampering,99,2,42,0,49.54961755786925,94.1747034250717,Outdated,Resolved,High
+419,Power Plant,Phishing,100,5,52,0,21.445990558584565,76.7732820606325,Outdated,Under Investigation,High
+420,Transportation,Phishing,71,5,15,1,42.90260242845231,99.4482726450426,Updated,Under Investigation,High
+421,Transportation,Unauthorized Access,31,6,88,0,44.347170502211455,98.3514179025093,Updated,Open,High
+422,Transportation,Phishing,54,2,74,0,26.709843587042304,87.13411980327822,Critical,Resolved,Medium
+423,Oil and Gas,Malware,97,1,85,0,33.4053412427568,71.55507976799754,Updated,Resolved,High
+424,Manufacturing,Equipment Tampering,99,6,45,0,16.566067489311692,87.97901933381648,Updated,Under Investigation,High
+425,Water Treatment,Unauthorized Access,60,5,57,0,33.86260361057808,75.49811445517813,Critical,Open,Medium
+426,Water Treatment,DDoS,51,0,92,0,42.40146882236115,79.82671981127118,Updated,Open,Medium
+427,Power Plant,Unauthorized Access,59,4,73,1,47.369454554523344,74.63646916419809,Critical,Open,High
+428,Manufacturing,DDoS,73,5,56,0,19.192657727390625,92.7939493218409,Outdated,Resolved,Medium
+429,Oil and Gas,Phishing,23,5,20,0,44.7178053060852,85.89651313914332,Critical,Under Investigation,Low
+430,Water Treatment,Equipment Tampering,19,3,10,0,8.32299727139088,96.55398594281876,Outdated,Open,Low
+431,Transportation,Malware,56,6,27,0,35.98104192738493,62.70929966150832,Updated,Resolved,Medium
+432,Transportation,Phishing,26,5,41,0,49.06989508471072,63.40254995386668,Updated,Under Investigation,Low
+433,Manufacturing,Unauthorized Access,3,3,45,0,31.46027675500216,92.906948562973,Critical,Open,Low
+434,Manufacturing,Phishing,15,7,14,0,2.0987991874640803,89.01151718135004,Updated,Open,Low
+435,Water Treatment,Phishing,16,7,76,0,16.987587408244288,76.2136930079719,Outdated,Resolved,Low
+436,Power Plant,Unauthorized Access,85,5,22,0,2.996247512733376,83.52615443868955,Critical,Resolved,Low
+437,Water Treatment,Phishing,33,4,73,0,5.4795665674966845,92.02219878439384,Critical,Open,Low
+438,Transportation,Equipment Tampering,0,5,85,0,12.033686610692444,91.04950807943614,Outdated,Under Investigation,Low
+439,Water Treatment,Equipment Tampering,20,8,2,0,17.702123739016965,66.24955959880256,Outdated,Open,Low
+440,Oil and Gas,Malware,4,7,58,0,33.60784018362286,61.35260221409063,Outdated,Open,Low
+441,Oil and Gas,Equipment Tampering,8,6,17,1,29.262837368732075,67.54362098303967,Critical,Under Investigation,Low
+442,Oil and Gas,DDoS,98,9,96,0,1.6577924024190636,89.35093444877302,Updated,Under Investigation,High
+443,Oil and Gas,Unauthorized Access,51,5,9,0,12.73323854519546,82.3821904190127,Outdated,Resolved,Low
+444,Transportation,Unauthorized Access,9,8,55,1,53.148137726189645,62.035307603383146,Critical,Under Investigation,High
+445,Oil and Gas,Equipment Tampering,23,7,84,0,7.364157419566116,86.29693345189682,Updated,Under Investigation,Medium
+446,Transportation,Unauthorized Access,34,11,29,0,46.16710425584155,96.91392670821512,Outdated,Under Investigation,Medium
+447,Power Plant,Phishing,45,5,58,0,39.885972915197456,63.615417680801805,Critical,Resolved,Medium
+448,Manufacturing,Phishing,24,7,99,0,12.022037482542649,60.87230771164331,Outdated,Resolved,Medium
+449,Water Treatment,Phishing,71,6,35,0,54.28581838761795,97.1551969312948,Updated,Open,High
+450,Oil and Gas,Phishing,33,7,11,0,24.28225045691964,77.50161206199968,Updated,Resolved,Low
+451,Power Plant,Unauthorized Access,15,7,25,0,55.4913251858892,81.56580116824817,Updated,Resolved,Low
+452,Oil and Gas,Phishing,83,9,69,0,12.696463840727189,71.97066819673216,Updated,Under Investigation,High
+453,Power Plant,DDoS,90,3,22,0,7.48312382706129,82.85404178033038,Updated,Under Investigation,Low
+454,Transportation,Unauthorized Access,55,3,87,0,9.207506672349082,82.89178165093361,Updated,Open,Medium
+455,Transportation,Equipment Tampering,53,4,34,1,10.395445773719436,85.40133267412162,Updated,Under Investigation,Medium
+456,Power Plant,Unauthorized Access,8,5,78,1,7.142028532288633,85.69331992790944,Updated,Under Investigation,Medium
+457,Manufacturing,Phishing,41,10,19,0,34.812469438586035,70.2174572983592,Updated,Open,Medium
+458,Manufacturing,Equipment Tampering,18,6,33,0,8.71297351048246,79.02746219117589,Outdated,Resolved,Low
+459,Water Treatment,Equipment Tampering,42,3,6,1,1.571093694642669,98.69786720475943,Updated,Open,Low
+460,Transportation,Phishing,77,6,16,0,33.806321553699455,89.96974531288527,Outdated,Under Investigation,Medium
+461,Oil and Gas,Unauthorized Access,23,1,93,0,22.151845187324486,89.57094156833104,Critical,Resolved,Low
+462,Power Plant,Unauthorized Access,87,5,36,0,58.023723812621405,70.73152731914986,Critical,Resolved,High
+463,Transportation,DDoS,74,5,3,0,17.42653701120457,95.78280303678628,Outdated,Resolved,Low
+464,Power Plant,Equipment Tampering,92,5,34,0,2.534373248096461,95.56159172692304,Updated,Resolved,Medium
+465,Power Plant,Equipment Tampering,61,6,94,0,34.915777984380284,92.41039739153594,Critical,Resolved,High
+466,Oil and Gas,Unauthorized Access,52,7,99,1,42.93757999684119,67.14322872294734,Updated,Under Investigation,High
+467,Transportation,Phishing,23,11,15,0,19.002562509837556,70.13661935496317,Updated,Under Investigation,Low
+468,Manufacturing,Malware,6,5,78,0,30.63079660182822,67.1522032215463,Outdated,Open,Low
+469,Manufacturing,Malware,32,5,87,1,20.002002980721617,62.344740843772925,Outdated,Open,High
+470,Power Plant,Unauthorized Access,49,4,26,1,50.01271489892935,73.72668421490066,Critical,Resolved,High
+471,Power Plant,Phishing,33,5,82,1,33.21383506542234,87.14802715142062,Critical,Resolved,High
+472,Oil and Gas,Equipment Tampering,74,7,98,0,1.1005723250980053,71.06338525642495,Outdated,Open,High
+473,Transportation,Unauthorized Access,39,3,2,0,21.118934587701453,62.36732801440361,Outdated,Resolved,Low
+474,Water Treatment,Phishing,12,3,21,1,35.19950661238745,89.60950422831894,Outdated,Open,Low
+475,Manufacturing,Phishing,32,1,24,0,8.466932237626352,93.38262984120598,Critical,Open,Low
+476,Manufacturing,DDoS,27,7,31,0,8.445525665192333,60.30446922820846,Updated,Resolved,Low
+477,Power Plant,Equipment Tampering,39,3,50,0,34.16077244156565,68.10703317804385,Critical,Resolved,Low
+478,Power Plant,Malware,41,6,1,0,39.07992150091786,79.68177915629232,Outdated,Open,Low
+479,Water Treatment,DDoS,72,4,63,1,15.259516432734664,89.8081659423872,Outdated,Under Investigation,High
+480,Power Plant,DDoS,66,6,35,1,15.78447366981668,75.73935368504762,Critical,Resolved,High
+481,Transportation,Malware,29,5,30,0,39.02916136050584,87.18780954321852,Updated,Open,Low
+482,Manufacturing,Equipment Tampering,35,7,88,0,19.270540855055504,80.87176638568491,Outdated,Under Investigation,Medium
+483,Oil and Gas,Equipment Tampering,77,7,24,0,15.273638011113864,89.58430340020153,Updated,Under Investigation,Medium
+484,Oil and Gas,Malware,91,5,52,1,2.595020856034445,85.5531336664227,Critical,Open,High
+485,Oil and Gas,Unauthorized Access,83,9,31,0,57.2703755640071,84.41502903229929,Outdated,Open,High
+486,Power Plant,Unauthorized Access,19,3,27,1,7.855685604442931,85.18456492070491,Outdated,Under Investigation,Low
+487,Water Treatment,Equipment Tampering,81,8,92,0,43.63704471506466,88.53932487602218,Updated,Resolved,High
+488,Transportation,Malware,76,5,91,0,33.34836185945328,63.35091193153664,Critical,Resolved,High
+489,Transportation,Equipment Tampering,42,1,84,1,19.3636818504696,62.76803758408473,Outdated,Resolved,High
+490,Water Treatment,DDoS,72,8,43,0,17.962040911279534,65.93612014590651,Outdated,Open,Medium
+491,Power Plant,Equipment Tampering,76,4,29,0,37.2825894056118,87.71203621789073,Updated,Open,Medium
+492,Oil and Gas,Unauthorized Access,97,6,45,0,24.433006531569777,61.84312881216434,Critical,Under Investigation,High
+493,Power Plant,Equipment Tampering,59,3,58,1,27.26677746660922,77.06572690750559,Outdated,Resolved,High
+494,Water Treatment,Phishing,98,1,99,0,56.082316525407045,97.70378859156284,Critical,Under Investigation,High
+495,Water Treatment,Malware,60,6,58,1,35.25795678358127,90.28924552180544,Critical,Open,High
+496,Manufacturing,DDoS,9,6,82,0,47.96047502557025,75.14768539278282,Updated,Resolved,Medium
+497,Power Plant,DDoS,97,5,28,0,56.64655099060832,92.83721683881409,Outdated,Open,High
+498,Manufacturing,Malware,21,8,85,1,23.23748589368492,81.8359597200385,Outdated,Open,High
+499,Power Plant,Malware,99,9,40,0,56.997445515210686,87.52910404091124,Critical,Under Investigation,High
+500,Manufacturing,Unauthorized Access,39,5,37,0,22.9117912052536,83.31337110317904,Updated,Resolved,Low
+501,Oil and Gas,Unauthorized Access,53,8,66,0,36.59656983468501,86.29545977235998,Outdated,Resolved,High
+502,Water Treatment,Equipment Tampering,28,7,26,0,12.0935631943919,72.73369721742594,Updated,Open,Low
+503,Oil and Gas,DDoS,6,4,15,0,15.078839834455811,76.6688135231556,Updated,Under Investigation,Low
+504,Power Plant,Malware,17,4,54,0,24.938553253059325,73.60756178156414,Critical,Under Investigation,Low
+505,Transportation,Unauthorized Access,79,5,60,0,36.5781211201655,94.21889088384953,Outdated,Resolved,High
+506,Oil and Gas,Equipment Tampering,24,6,38,0,43.84095176276964,96.12414182922282,Updated,Open,Low
+507,Manufacturing,Phishing,53,7,47,0,38.27496534196253,85.28132386153425,Critical,Open,Medium
+508,Oil and Gas,DDoS,61,5,26,1,5.042654290838197,70.39688800525956,Outdated,Open,Medium
+509,Oil and Gas,Phishing,57,6,5,1,42.57741159986079,91.99917409899209,Updated,Open,High
+510,Water Treatment,Unauthorized Access,44,9,31,0,52.19873191130496,83.21451615039659,Updated,Open,Medium
+511,Manufacturing,Equipment Tampering,38,6,70,1,17.314443541187725,85.67477606327407,Updated,Resolved,High
+512,Transportation,Unauthorized Access,3,9,27,1,39.60052617794148,94.77482948034437,Critical,Resolved,Medium
+513,Oil and Gas,Equipment Tampering,35,7,28,1,23.14548179581428,68.19348548618382,Critical,Under Investigation,Medium
+514,Oil and Gas,Unauthorized Access,56,6,83,1,38.97691542125843,73.72079382608769,Outdated,Under Investigation,High
+515,Manufacturing,Unauthorized Access,20,9,80,0,26.265634805702422,65.12336012209406,Critical,Under Investigation,Medium
+516,Oil and Gas,Equipment Tampering,54,3,9,0,20.203425852178885,81.93745253606153,Outdated,Open,Low
+517,Manufacturing,Phishing,68,5,49,0,29.51685086049188,88.22438114207233,Outdated,Open,Medium
+518,Manufacturing,Equipment Tampering,63,4,66,0,48.23323657860395,70.7923403371739,Outdated,Resolved,High
+519,Oil and Gas,Malware,17,2,97,0,6.919107817325086,92.28410986289045,Outdated,Under Investigation,Low
+520,Transportation,Phishing,4,2,98,0,46.52877122446533,64.99531929463136,Outdated,Under Investigation,Medium
+521,Power Plant,DDoS,55,4,86,0,4.260179082606941,88.46635786647083,Updated,Under Investigation,Medium
+522,Water Treatment,Unauthorized Access,54,5,69,0,43.26023609401284,82.2958476300638,Outdated,Resolved,High
+523,Transportation,Equipment Tampering,11,3,59,1,25.05693938647269,98.40839163920889,Critical,Under Investigation,Medium
+524,Water Treatment,DDoS,92,10,26,0,15.397162718528032,76.72592913319207,Updated,Resolved,Medium
+525,Power Plant,DDoS,6,6,29,0,24.111577224016173,74.02058138034815,Outdated,Open,Low
+526,Water Treatment,Unauthorized Access,88,10,66,1,53.97629506518054,75.31103099753187,Critical,Resolved,High
+527,Power Plant,Unauthorized Access,100,1,38,1,49.433689438396165,62.230765874552525,Updated,Under Investigation,High
+528,Manufacturing,Unauthorized Access,68,3,12,0,55.97761288720059,76.01515599067343,Critical,Resolved,Medium
+529,Power Plant,Equipment Tampering,95,6,16,1,39.43531062574388,90.40167874183236,Updated,Resolved,High
+530,Power Plant,Malware,7,3,88,0,41.83996343206877,98.27583042149236,Critical,Open,Medium
+531,Manufacturing,DDoS,45,2,71,0,52.08131341272916,71.07968904700031,Outdated,Under Investigation,Medium
+532,Oil and Gas,Unauthorized Access,1,2,48,1,8.573760458980063,91.32044816211028,Critical,Open,Low
+533,Oil and Gas,Phishing,93,4,65,0,32.4587552549446,72.66996410745995,Critical,Open,High
+534,Manufacturing,Phishing,47,7,25,0,41.96924732290973,63.84147891652529,Updated,Resolved,Medium
+535,Water Treatment,Malware,17,5,94,0,56.71667209881566,76.62102364309038,Updated,Open,High
+536,Oil and Gas,Unauthorized Access,53,5,4,0,16.212250503658158,65.82867359071533,Critical,Resolved,Low
+537,Transportation,Phishing,67,1,92,0,5.8824260437511695,62.859820728357846,Outdated,Under Investigation,Medium
+538,Transportation,Phishing,33,2,43,0,30.153884379696063,84.33105749930448,Updated,Resolved,Low
+539,Oil and Gas,Unauthorized Access,39,3,34,0,21.213938604027103,93.04424768842672,Critical,Resolved,Low
+540,Water Treatment,Phishing,42,5,51,0,43.46394413580709,80.82195237057675,Outdated,Under Investigation,Medium
+541,Manufacturing,Unauthorized Access,30,3,85,1,41.816210475290696,91.6078238851924,Updated,Open,High
+542,Power Plant,Unauthorized Access,49,7,90,1,23.023025926608863,96.55185996258626,Outdated,Resolved,High
+543,Manufacturing,Unauthorized Access,35,0,5,0,57.065392199997255,85.92201395526287,Outdated,Under Investigation,Low
+544,Water Treatment,DDoS,28,7,2,0,59.752809416089,67.93487455469825,Updated,Under Investigation,Low
+545,Power Plant,Equipment Tampering,88,4,12,0,48.20983625046733,99.54968055455664,Critical,Open,Medium
+546,Manufacturing,DDoS,60,6,87,0,40.76719605069086,68.14344350578773,Updated,Resolved,High
+547,Power Plant,Malware,29,4,7,0,47.73789138018595,85.13529594886009,Updated,Under Investigation,Low
+548,Transportation,DDoS,71,4,55,0,2.778254048051456,70.93053612992529,Updated,Under Investigation,Medium
+549,Power Plant,Malware,65,5,4,1,44.52548530365109,97.65458336440696,Critical,Open,High
+550,Transportation,Equipment Tampering,40,2,19,0,48.78465446547475,78.88624563750801,Outdated,Under Investigation,Low
+551,Manufacturing,Unauthorized Access,19,5,95,1,36.644553573827054,68.62321946934091,Updated,Resolved,High
+552,Manufacturing,Unauthorized Access,29,5,83,1,43.37472682702181,93.05304303428883,Outdated,Open,High
+553,Oil and Gas,Unauthorized Access,41,4,36,1,9.66174478924428,97.50523567312231,Critical,Resolved,Medium
+554,Transportation,Malware,65,3,61,1,13.027929459318852,89.00225214384035,Critical,Open,High
+555,Water Treatment,Malware,47,2,26,1,19.77896620585153,78.46452117108427,Outdated,Under Investigation,Medium
+556,Oil and Gas,Malware,29,6,40,1,31.40035941733072,64.04438744424185,Outdated,Open,High
+557,Manufacturing,Equipment Tampering,67,3,59,1,9.91285715872566,85.00562886467146,Outdated,Open,High
+558,Manufacturing,Malware,70,10,53,0,43.423818405145326,80.64719869178163,Critical,Open,High
+559,Water Treatment,Unauthorized Access,27,2,17,0,35.53803061507666,85.62753560842067,Outdated,Open,Low
+560,Oil and Gas,Malware,22,11,72,0,31.543497871339085,83.4048573760301,Outdated,Under Investigation,Medium
+561,Oil and Gas,Malware,0,6,7,1,54.918502278031625,66.14887378651784,Critical,Open,Medium
+562,Water Treatment,Phishing,50,5,77,0,23.877988106710365,78.48600642453721,Critical,Open,Medium
+563,Oil and Gas,DDoS,20,2,28,0,5.596382591387478,86.14006670138089,Updated,Open,Low
+564,Water Treatment,Unauthorized Access,60,9,60,1,32.6768323806848,69.37631646620818,Updated,Under Investigation,High
+565,Oil and Gas,Malware,61,8,96,0,1.140742611788664,96.755760056401,Outdated,Open,High
+566,Manufacturing,Malware,88,3,23,1,39.367884592956095,79.08630019626598,Outdated,Resolved,High
+567,Power Plant,Phishing,93,4,13,1,38.07706948901057,80.46359116117219,Critical,Resolved,High
+568,Transportation,DDoS,47,5,22,0,18.148542863892214,88.10065278034654,Critical,Open,Low
+569,Water Treatment,Equipment Tampering,3,7,34,0,57.44295457406439,62.542537128466094,Outdated,Resolved,Low
+570,Water Treatment,Unauthorized Access,13,8,75,0,25.4613335334643,73.22017438515066,Updated,Open,Medium
+571,Manufacturing,Unauthorized Access,39,3,75,1,11.314556532760204,96.23808596107284,Outdated,Under Investigation,High
+572,Manufacturing,Equipment Tampering,65,7,54,0,20.39995521200349,80.37577120112597,Updated,Under Investigation,Medium
+573,Water Treatment,DDoS,90,9,52,0,31.90797486396704,98.9899892083168,Critical,Open,High
+574,Transportation,Phishing,54,4,12,0,37.51211331122016,60.68635926361376,Updated,Under Investigation,Low
+575,Manufacturing,Equipment Tampering,7,5,17,0,1.9504731386225664,76.1897421818818,Outdated,Under Investigation,Low
+576,Manufacturing,Malware,16,3,1,0,50.27142698789493,74.97021693771862,Critical,Resolved,Low
+577,Oil and Gas,Phishing,97,6,100,0,27.317341949734125,91.84747845990432,Outdated,Open,High
+578,Manufacturing,Unauthorized Access,80,6,10,1,21.94918106564316,65.81454918642847,Critical,Resolved,High
+579,Oil and Gas,Equipment Tampering,55,5,45,0,45.97082710037242,65.5041355586885,Critical,Open,Medium
+580,Power Plant,Malware,40,10,52,1,30.178077721716043,79.73286006972964,Critical,Open,High
+581,Water Treatment,Phishing,86,8,52,0,59.14780760456599,89.72168611926635,Critical,Under Investigation,High
+582,Manufacturing,Phishing,63,4,51,0,15.586067631468632,70.23862086762611,Critical,Open,Medium
+583,Power Plant,Equipment Tampering,44,4,20,0,19.53773237461233,82.71750794479536,Outdated,Open,Low
+584,Manufacturing,Unauthorized Access,12,6,25,0,16.161936163771202,67.0751711369289,Updated,Under Investigation,Low
+585,Manufacturing,DDoS,75,4,86,1,10.886332542469242,63.10750746680044,Updated,Under Investigation,High
+586,Manufacturing,Malware,33,4,87,1,37.26644136849576,97.20615914179388,Outdated,Resolved,High
+587,Water Treatment,DDoS,87,6,28,0,59.61835950694413,75.72020303497865,Updated,Open,High
+588,Power Plant,Unauthorized Access,26,8,72,0,42.91490756595832,75.77156206943731,Outdated,Resolved,Medium
+589,Transportation,Equipment Tampering,36,2,100,0,16.387150567988435,71.92287789064889,Updated,Open,Medium
+590,Power Plant,Phishing,76,3,62,0,54.73628318972186,78.56666247136556,Outdated,Resolved,High
+591,Manufacturing,Equipment Tampering,36,5,41,1,5.052489743659598,76.22762650695748,Critical,Resolved,Medium
+592,Transportation,Malware,56,6,56,1,10.875587416274792,87.27585900991363,Outdated,Under Investigation,High
+593,Oil and Gas,Phishing,52,4,65,0,7.760333959207785,61.44858029535302,Critical,Open,Low
+594,Power Plant,Unauthorized Access,28,3,78,1,56.50634966913572,95.66723104488888,Outdated,Resolved,High
+595,Power Plant,Unauthorized Access,54,4,89,0,14.650052914668851,94.65013677513852,Updated,Open,Medium
+596,Transportation,Malware,24,7,69,0,59.63430137347415,95.40634123489328,Outdated,Open,Medium
+597,Oil and Gas,Malware,37,5,66,1,38.441073167158535,68.90548442844369,Updated,Resolved,High
+598,Power Plant,DDoS,87,2,98,1,54.37068111725979,77.48730581874813,Outdated,Under Investigation,High
+599,Oil and Gas,DDoS,19,5,35,0,18.7206568689648,61.50883217698155,Outdated,Open,Low
+600,Water Treatment,Unauthorized Access,72,5,61,0,51.388100995548704,71.1514221982656,Updated,Under Investigation,High
+601,Water Treatment,Phishing,81,5,69,0,46.23818599215716,69.68677173795945,Critical,Open,High
+602,Manufacturing,Unauthorized Access,31,10,71,0,20.143861496792937,90.9030823969792,Critical,Resolved,Medium
+603,Oil and Gas,DDoS,12,3,63,0,16.17696038520942,99.28051284222002,Updated,Under Investigation,Low
+604,Oil and Gas,Malware,13,4,68,0,43.28139030754374,99.75375839561892,Outdated,Under Investigation,Low
+605,Water Treatment,DDoS,98,3,73,0,10.47660340782107,85.72298460592496,Updated,Under Investigation,High
+606,Oil and Gas,DDoS,68,6,45,0,32.5768435530328,78.03692794127956,Updated,Under Investigation,Medium
+607,Water Treatment,Phishing,82,6,16,0,45.28954973985547,75.36768450721442,Outdated,Open,Medium
+608,Water Treatment,Equipment Tampering,47,9,4,0,50.88644289880166,93.92007069428332,Critical,Resolved,Medium
+609,Power Plant,DDoS,6,7,65,0,25.007892260007544,73.46114202192835,Updated,Under Investigation,Low
+610,Manufacturing,Equipment Tampering,5,8,61,1,51.35906105972633,67.25869563044641,Updated,Under Investigation,High
+611,Manufacturing,Unauthorized Access,50,4,29,0,49.430860072852326,90.9605661287022,Critical,Under Investigation,Medium
+612,Oil and Gas,Equipment Tampering,95,6,77,0,8.299930661081337,92.24164353565104,Updated,Resolved,High
+613,Water Treatment,Malware,33,7,60,1,10.559241190577682,96.29184236180498,Outdated,Resolved,High
+614,Oil and Gas,Unauthorized Access,70,6,24,0,56.66694602657645,99.49539966813832,Outdated,Resolved,Medium
+615,Power Plant,Phishing,80,4,35,0,56.83266999305351,78.48390166722373,Outdated,Resolved,High
+616,Manufacturing,Equipment Tampering,46,1,87,0,30.05631303361344,81.56529034850534,Outdated,Open,Medium
+617,Water Treatment,DDoS,34,4,81,1,6.462487342150478,61.958500354865,Updated,Under Investigation,High
+618,Power Plant,Equipment Tampering,78,4,26,1,29.80253393777989,68.53348089192579,Updated,Under Investigation,High
+619,Power Plant,Malware,88,4,5,0,12.555744413091318,96.94646090141248,Outdated,Resolved,Low
+620,Power Plant,Unauthorized Access,70,5,18,0,59.29893989572173,87.80493637831606,Critical,Under Investigation,Medium
+621,Power Plant,DDoS,42,6,21,0,15.727674086561215,99.98293839309504,Updated,Open,Low
+622,Transportation,Phishing,7,6,36,0,45.42123512498549,79.21353663615582,Outdated,Open,Low
+623,Transportation,Malware,50,2,12,0,48.10503859021918,68.11050246846614,Outdated,Resolved,Low
+624,Oil and Gas,Phishing,90,4,51,1,9.89922109598785,65.89926438177123,Updated,Open,High
+625,Transportation,DDoS,65,4,55,0,19.47453691074788,85.01813376613217,Critical,Under Investigation,Medium
+626,Power Plant,Equipment Tampering,5,4,72,0,25.295855305575788,99.14435740097042,Critical,Open,Low
+627,Power Plant,Phishing,77,6,16,0,5.880180066407401,84.15382667224046,Updated,Resolved,Low
+628,Manufacturing,Phishing,27,3,24,0,46.324754386258284,64.73593368742743,Critical,Resolved,Low
+629,Manufacturing,DDoS,51,4,28,1,3.223608106778605,70.19537518323327,Outdated,Resolved,Medium
+630,Manufacturing,DDoS,18,7,98,1,25.481239914517857,77.3649872323669,Critical,Open,High
+631,Water Treatment,DDoS,75,2,7,1,1.0327342973111553,72.82269653680909,Outdated,Resolved,Medium
+632,Water Treatment,Unauthorized Access,92,4,95,0,42.81265116382398,66.15232240136524,Critical,Under Investigation,High
+633,Water Treatment,DDoS,71,10,55,1,29.320260703375,66.86030914801397,Updated,Under Investigation,High
+634,Power Plant,Unauthorized Access,13,4,74,0,15.70123521958281,80.72641938432827,Critical,Resolved,Low
+635,Manufacturing,DDoS,28,3,29,0,38.03053856010212,62.45307595375115,Updated,Resolved,Low
+636,Manufacturing,Phishing,69,5,9,0,28.97897893220633,92.63629058562827,Critical,Resolved,Low
+637,Water Treatment,Malware,5,3,67,0,22.00277776014711,67.69734496411992,Updated,Resolved,Low
+638,Transportation,DDoS,82,1,20,0,36.409359503054326,76.71471034577036,Critical,Under Investigation,Low
+639,Transportation,Unauthorized Access,65,4,11,0,34.916763996655455,82.90478818879717,Outdated,Under Investigation,Low
+640,Power Plant,Phishing,87,6,55,0,30.37345001532967,69.47968388588717,Outdated,Under Investigation,High
+641,Water Treatment,Equipment Tampering,48,6,66,1,12.130745880580394,98.4521442729028,Critical,Resolved,High
+642,Water Treatment,Equipment Tampering,30,7,100,0,5.403298737740843,61.22206896455078,Critical,Resolved,Medium
+643,Manufacturing,DDoS,51,6,73,1,38.73200486934012,77.40774174796137,Outdated,Open,High
+644,Oil and Gas,Unauthorized Access,86,8,6,0,25.76096144441477,95.56341468525474,Outdated,Resolved,Medium
+645,Power Plant,Equipment Tampering,18,4,82,0,19.73153949468125,96.75575818418513,Critical,Under Investigation,Low
+646,Water Treatment,Equipment Tampering,22,7,73,0,35.43442860747086,87.53946693063205,Updated,Resolved,Medium
+647,Oil and Gas,Unauthorized Access,29,1,76,1,25.14320226051193,95.3763475549341,Outdated,Resolved,High
+648,Power Plant,DDoS,6,2,64,1,47.215234371152896,70.5656796303274,Critical,Resolved,Medium
+649,Transportation,DDoS,4,4,6,0,17.100617605618968,80.61944469962029,Critical,Resolved,Low
+650,Transportation,Phishing,63,6,34,0,40.638309984649474,73.08937029428002,Critical,Under Investigation,Medium
+651,Oil and Gas,DDoS,72,5,38,0,36.10446197162622,66.2745259686306,Critical,Open,Medium
+652,Oil and Gas,Malware,82,4,16,1,47.66823286540093,97.2057891955018,Critical,Open,High
+653,Oil and Gas,Equipment Tampering,24,8,27,0,13.216264207448804,91.77711074158906,Updated,Resolved,Low
+654,Manufacturing,Equipment Tampering,85,2,51,1,58.33034989170831,70.56010512600932,Updated,Open,High
+655,Water Treatment,Malware,11,4,88,0,43.34100189484288,88.04309276551471,Outdated,Resolved,Medium
+656,Transportation,Phishing,86,7,18,1,50.58841678354354,76.56070149249373,Critical,Resolved,High
+657,Water Treatment,Phishing,91,5,55,0,55.24838939697523,97.69965777131644,Outdated,Resolved,High
+658,Oil and Gas,Unauthorized Access,45,3,55,0,15.688364742015873,84.48848203955171,Critical,Resolved,Low
+659,Power Plant,Equipment Tampering,49,6,51,0,29.306756029770465,63.88337724936139,Outdated,Open,Medium
+660,Transportation,Phishing,79,6,26,0,46.39158894469553,68.40590530312812,Outdated,Open,Medium
+661,Water Treatment,Unauthorized Access,98,4,26,0,53.588759231649576,76.01397117473857,Outdated,Under Investigation,High
+662,Transportation,Equipment Tampering,20,5,19,0,44.75706360272561,69.02819401500355,Outdated,Resolved,Low
+663,Power Plant,Malware,79,4,93,0,45.593444320218886,73.38655058023133,Outdated,Resolved,High
+664,Water Treatment,Malware,19,5,61,1,10.303502597400286,85.32989634065336,Critical,Resolved,Medium
+665,Transportation,Equipment Tampering,99,3,74,1,33.59574041403633,81.75846001191434,Outdated,Resolved,High
+666,Power Plant,Malware,71,6,1,0,24.013621238620747,80.17992430535766,Critical,Under Investigation,Low
+667,Manufacturing,Phishing,87,8,3,1,48.36527769423581,91.469825383363,Outdated,Open,High
+668,Manufacturing,DDoS,99,3,8,0,36.98138617445508,69.65634044497638,Outdated,Open,Medium
+669,Power Plant,Equipment Tampering,40,8,71,0,41.72473620801525,62.38700309439344,Updated,Under Investigation,High
+670,Power Plant,Unauthorized Access,7,4,72,1,11.1010169966281,64.76668202482324,Outdated,Resolved,Medium
+671,Power Plant,Unauthorized Access,76,3,34,1,14.498807464587696,85.39666887945302,Outdated,Open,High
+672,Transportation,Equipment Tampering,25,5,60,0,46.23684707861103,71.14129960837215,Outdated,Open,Medium
+673,Water Treatment,Equipment Tampering,92,4,62,1,57.21753672826414,77.03330401331469,Outdated,Resolved,High
+674,Transportation,DDoS,95,5,59,1,3.359757187067328,62.44367225647045,Outdated,Under Investigation,High
+675,Manufacturing,DDoS,41,7,36,1,55.46961337919045,72.38455407151916,Updated,Open,High
+676,Manufacturing,Phishing,70,6,35,1,19.61866739934944,71.09229817693097,Updated,Open,High
+677,Manufacturing,Phishing,40,4,23,0,14.65765683454461,62.49848243436526,Outdated,Resolved,Low
+678,Power Plant,Unauthorized Access,17,9,57,1,14.630266946083973,89.69842995047594,Outdated,Open,High
+679,Transportation,DDoS,90,3,26,0,37.23554719917271,72.77868334671572,Critical,Under Investigation,Medium
+680,Oil and Gas,Unauthorized Access,99,3,8,0,33.78660447269625,89.92156485951729,Outdated,Resolved,Medium
+681,Oil and Gas,DDoS,76,3,83,0,31.04688086545712,74.27442666618924,Outdated,Under Investigation,High
+682,Water Treatment,Phishing,67,8,31,1,56.97469020942326,82.27752989280336,Outdated,Resolved,High
+683,Oil and Gas,Malware,96,6,35,0,26.28917776425484,96.9637492857673,Updated,Under Investigation,Medium
+684,Manufacturing,Phishing,14,6,93,0,36.33130932937311,92.78002526983272,Outdated,Resolved,Medium
+685,Power Plant,Unauthorized Access,71,5,91,0,19.255867581955545,81.82066328140509,Critical,Under Investigation,High
+686,Power Plant,DDoS,8,12,72,0,21.21867849941509,83.71011534858731,Updated,Under Investigation,Medium
+687,Transportation,Malware,3,3,35,0,42.593230472208624,73.23948226432834,Outdated,Open,Low
+688,Manufacturing,Phishing,78,5,93,0,32.27869959075456,96.3622333867842,Updated,Resolved,High
+689,Manufacturing,Phishing,52,6,63,0,55.72555172325823,96.59284625714432,Updated,Under Investigation,High
+690,Water Treatment,DDoS,57,13,36,1,21.72780221595592,80.51413493662702,Outdated,Open,High
+691,Transportation,DDoS,3,3,28,0,38.87723918153832,65.84830133279952,Updated,Under Investigation,Low
+692,Water Treatment,Unauthorized Access,4,7,77,0,37.7229311763577,72.8976084227517,Updated,Resolved,Medium
+693,Manufacturing,Malware,2,2,97,0,20.557006120281365,66.74481256468185,Updated,Resolved,Low
+694,Power Plant,Malware,97,5,17,0,15.803320300780538,95.84960538314265,Critical,Resolved,Medium
+695,Water Treatment,DDoS,94,3,98,1,58.41793190723955,68.76239664441738,Updated,Open,High
+696,Power Plant,Equipment Tampering,100,10,88,0,37.87734281456229,68.961316790696,Outdated,Resolved,High
+697,Transportation,DDoS,77,8,58,1,22.08610488389215,83.59346144160604,Critical,Resolved,High
+698,Power Plant,Equipment Tampering,97,6,27,1,38.17623358789981,88.3652309719241,Updated,Open,High
+699,Water Treatment,Unauthorized Access,74,7,4,1,50.91007832683671,99.35350922826775,Critical,Under Investigation,High
+700,Water Treatment,Equipment Tampering,75,4,55,0,50.85958895653358,92.04859785767452,Outdated,Open,High
+701,Transportation,Phishing,77,4,34,1,17.566189168352373,99.8907576116788,Critical,Resolved,High
+702,Power Plant,DDoS,45,3,78,0,46.41161946296297,61.96297008687085,Updated,Under Investigation,Medium
+703,Water Treatment,DDoS,66,7,27,0,26.351047956769985,78.65442347501154,Outdated,Open,Medium
+704,Manufacturing,Equipment Tampering,61,3,84,0,6.866003532852752,87.22122103659329,Updated,Open,Medium
+705,Water Treatment,DDoS,80,4,59,0,14.565937706380092,62.502251617785184,Critical,Under Investigation,Medium
+706,Oil and Gas,DDoS,4,4,31,0,4.701619465737068,86.84078363700785,Critical,Open,Low
+707,Transportation,Phishing,32,0,80,0,26.894145827830844,66.02899486446574,Outdated,Under Investigation,Low
+708,Power Plant,Equipment Tampering,55,6,21,0,30.748182573857136,66.87061258289938,Critical,Open,Low
+709,Transportation,Malware,84,3,77,0,9.648967647614365,86.83397598651885,Updated,Open,Medium
+710,Oil and Gas,DDoS,37,6,27,0,45.00891979861967,94.98948886913216,Critical,Resolved,Low
+711,Power Plant,Equipment Tampering,36,5,1,0,45.97981777496695,90.28702327233312,Outdated,Under Investigation,Low
+712,Power Plant,Unauthorized Access,9,3,77,0,41.82351515860131,98.67160649420458,Updated,Open,Low
+713,Water Treatment,DDoS,3,7,32,0,35.40309468071684,66.15699276592409,Critical,Resolved,Low
+714,Power Plant,Phishing,31,4,69,0,26.58099969966385,66.96388551122917,Updated,Under Investigation,Medium
+715,Manufacturing,Unauthorized Access,66,7,4,0,6.214731873209957,71.51778875733261,Outdated,Open,Low
+716,Transportation,Malware,92,8,30,0,44.23282466885141,84.70067804627672,Critical,Under Investigation,High
+717,Manufacturing,Phishing,47,11,99,0,19.34029268831632,63.112988861408176,Outdated,Under Investigation,High
+718,Transportation,Equipment Tampering,65,11,9,0,39.97575181469561,69.31541476022984,Updated,Under Investigation,Medium
+719,Water Treatment,Unauthorized Access,91,5,29,0,44.1995372985353,64.0983218969989,Critical,Under Investigation,Medium
+720,Power Plant,DDoS,94,6,83,0,17.212033224694693,92.86617021315396,Outdated,Under Investigation,High
+721,Oil and Gas,Equipment Tampering,96,8,49,0,44.31473994184432,83.35514333431257,Outdated,Under Investigation,High
+722,Transportation,Malware,54,3,99,0,52.30736752629022,81.31185442451641,Critical,Under Investigation,High
+723,Oil and Gas,Unauthorized Access,30,7,64,0,59.78405367951908,75.60835911326114,Updated,Under Investigation,Medium
+724,Manufacturing,Phishing,7,6,32,1,12.605002257717128,90.9581183834564,Updated,Resolved,Low
+725,Power Plant,Unauthorized Access,85,6,66,0,42.76113262627288,68.88589775968967,Updated,Open,High
+726,Transportation,Equipment Tampering,18,7,48,0,21.302482226275632,97.29692177689157,Updated,Resolved,Low
+727,Oil and Gas,Phishing,52,3,16,1,33.71340222169531,86.95808408792574,Critical,Under Investigation,Medium
+728,Water Treatment,Phishing,60,4,30,0,37.9212945395954,63.83175422822645,Updated,Open,Medium
+729,Water Treatment,Phishing,100,6,81,0,24.21639013010576,81.61405216747019,Critical,Under Investigation,High
+730,Manufacturing,Phishing,22,3,89,1,15.501412546319758,99.21384731398408,Updated,Under Investigation,High
+731,Power Plant,Malware,85,7,88,0,58.00626657515645,74.98237950562374,Updated,Open,High
+732,Oil and Gas,Equipment Tampering,79,5,59,0,2.8920752822740545,87.73494014731557,Critical,Under Investigation,Medium
+733,Oil and Gas,Phishing,88,3,32,0,1.8146306114761737,83.39834781497618,Updated,Open,Low
+734,Transportation,DDoS,36,9,14,0,5.62837847719749,98.08855090359734,Updated,Resolved,Low
+735,Power Plant,Phishing,47,3,16,0,17.10767233250909,69.29067173882407,Outdated,Resolved,Low
+736,Oil and Gas,DDoS,27,4,78,0,22.06297822660226,67.47308003054549,Critical,Open,Medium
+737,Manufacturing,Equipment Tampering,29,5,33,0,38.705479856484295,98.40320941675913,Outdated,Resolved,Low
+738,Water Treatment,DDoS,30,8,36,1,13.796662687753706,74.09548238773442,Critical,Resolved,Medium
+739,Transportation,Equipment Tampering,35,5,8,0,50.03684640040772,76.88972408053576,Outdated,Under Investigation,Low
+740,Oil and Gas,DDoS,32,9,14,0,10.71298464915632,64.526798764831,Updated,Open,Low
+741,Transportation,Equipment Tampering,1,6,25,0,35.86177926893021,85.68892483051246,Outdated,Under Investigation,Low
+742,Manufacturing,Phishing,3,6,40,0,10.09619543278732,76.59726451208128,Updated,Under Investigation,Low
+743,Water Treatment,Phishing,40,8,84,0,16.85190758944595,91.96241354779072,Updated,Resolved,Medium
+744,Transportation,DDoS,89,4,45,1,54.24619261086795,73.80788058295929,Outdated,Open,High
+745,Transportation,Phishing,28,4,37,1,27.108012726280844,90.70909221723,Updated,Open,Medium
+746,Manufacturing,Malware,93,2,51,1,51.41225799671842,61.50201589470608,Updated,Resolved,High
+747,Oil and Gas,Equipment Tampering,1,7,49,0,33.81302525445139,89.4354924805024,Critical,Under Investigation,Low
+748,Oil and Gas,Equipment Tampering,39,5,60,0,23.213045662406294,88.57826483745859,Critical,Under Investigation,Medium
+749,Oil and Gas,Unauthorized Access,43,3,82,0,33.10115028071929,85.53957536633659,Outdated,Open,Medium
+750,Power Plant,Malware,97,2,49,0,38.94366060977261,66.29447771472731,Critical,Under Investigation,High
+751,Transportation,Malware,79,8,82,1,2.9518142587927216,99.48810186669331,Critical,Open,High
+752,Transportation,Unauthorized Access,21,4,33,1,11.145918017375177,93.3955261076872,Outdated,Open,Low
+753,Oil and Gas,Phishing,6,8,80,0,54.52288172087932,71.24877926199132,Updated,Resolved,Medium
+754,Oil and Gas,Malware,33,5,19,0,6.449406349945314,65.0559320219813,Critical,Open,Low
+755,Oil and Gas,Equipment Tampering,6,6,4,0,1.3219200638478463,90.9115562277639,Outdated,Open,Low
+756,Oil and Gas,Phishing,45,6,82,0,29.317688628929293,73.77427314960667,Outdated,Resolved,Medium
+757,Power Plant,Phishing,70,3,37,1,56.77349581708625,77.6334702793074,Updated,Open,High
+758,Water Treatment,Phishing,33,5,83,0,42.24678468624508,88.22925414469972,Outdated,Resolved,Medium
+759,Transportation,Equipment Tampering,11,6,99,0,47.63086748570648,65.63865724663329,Updated,Under Investigation,Medium
+760,Oil and Gas,DDoS,20,5,96,0,42.32738042407114,91.0497758520152,Critical,Under Investigation,Medium
+761,Transportation,Malware,42,4,58,0,7.156074125476781,74.17170486078936,Outdated,Resolved,Low
+762,Water Treatment,Phishing,55,7,12,1,44.1951937270853,86.64255919832735,Updated,Under Investigation,High
+763,Power Plant,Equipment Tampering,57,4,19,0,6.258330571199652,79.38359816238233,Critical,Under Investigation,Low
+764,Power Plant,Phishing,91,6,2,0,54.85410938032825,83.21896811424585,Updated,Resolved,Medium
+765,Oil and Gas,DDoS,96,3,8,0,1.0281649942470952,84.3373000537879,Outdated,Open,Low
+766,Power Plant,Phishing,50,8,87,0,1.3861246499379332,70.53912174667475,Critical,Open,Medium
+767,Water Treatment,Phishing,30,3,50,0,31.21086404654145,83.06241382558139,Outdated,Resolved,Low
+768,Oil and Gas,Malware,76,7,70,0,7.119740195251172,81.61013890794061,Outdated,Under Investigation,Medium
+769,Power Plant,DDoS,80,7,12,0,33.34201045291383,83.95944653592615,Critical,Under Investigation,Medium
+770,Power Plant,Malware,6,8,52,0,53.70586263101234,85.8534438924492,Updated,Open,Medium
+771,Manufacturing,DDoS,47,4,73,0,23.742895741111735,76.9546282943318,Outdated,Open,Medium
+772,Oil and Gas,Equipment Tampering,96,6,26,0,26.280121314613663,88.03596838360579,Outdated,Open,Medium
+773,Manufacturing,Unauthorized Access,36,7,78,0,31.676753349212504,97.22899084217732,Outdated,Resolved,Medium
+774,Oil and Gas,Unauthorized Access,84,3,57,0,43.00856897428235,78.77363894929655,Outdated,Open,High
+775,Transportation,Unauthorized Access,3,6,84,1,41.378149970316926,68.12226759041958,Critical,Resolved,High
+776,Water Treatment,DDoS,21,7,32,0,27.837927807329997,88.33198007167533,Critical,Under Investigation,Low
+777,Power Plant,Phishing,15,5,26,0,26.74659532782994,92.12179007099073,Critical,Resolved,Low
+778,Transportation,Equipment Tampering,12,7,47,0,13.407990839777128,84.81993768775283,Outdated,Resolved,Low
+779,Power Plant,Malware,89,3,5,0,42.68132156703879,88.65276841516817,Updated,Under Investigation,Medium
+780,Power Plant,Phishing,97,1,99,0,58.266444925283,90.75200364880745,Updated,Under Investigation,High
+781,Oil and Gas,Unauthorized Access,45,4,97,0,45.67127404140925,81.85058370885862,Outdated,Under Investigation,High
+782,Transportation,Malware,10,2,70,1,53.39315489322029,83.81849127382976,Critical,Resolved,High
+783,Transportation,Phishing,80,5,90,1,40.95201269521093,72.56695629831937,Outdated,Open,High
+784,Manufacturing,Unauthorized Access,21,8,9,0,4.28700085065942,78.1994715336688,Outdated,Under Investigation,Low
+785,Power Plant,Malware,23,8,43,1,12.750836537148697,76.00747296161637,Critical,Under Investigation,Medium
+786,Water Treatment,DDoS,9,7,23,1,42.1273016721896,96.50785494698373,Updated,Resolved,Medium
+787,Transportation,Phishing,15,3,15,0,1.6471088220400905,87.0606412905427,Updated,Open,Low
+788,Manufacturing,Unauthorized Access,25,5,86,1,21.269295112489903,89.13425077567486,Outdated,Open,High
+789,Oil and Gas,Unauthorized Access,69,2,66,0,45.59986472278128,91.01943862161704,Updated,Resolved,Medium
+790,Manufacturing,Equipment Tampering,48,4,90,0,59.165376605038205,95.69550836481936,Updated,Under Investigation,High
+791,Oil and Gas,Phishing,69,7,12,1,26.34171024501071,71.26035740142314,Outdated,Under Investigation,High
+792,Power Plant,Phishing,53,11,40,1,43.39291188779855,85.92506960381246,Critical,Open,High
+793,Oil and Gas,DDoS,19,12,70,0,42.4840925418343,93.73167995683283,Outdated,Resolved,High
+794,Power Plant,Malware,61,4,82,0,40.630126756341305,61.2996991975113,Critical,Under Investigation,High
+795,Transportation,Equipment Tampering,56,2,13,0,57.35163488994147,64.0814400382528,Critical,Open,Low
+796,Oil and Gas,Equipment Tampering,4,7,84,0,2.827145254805244,85.01389129293179,Outdated,Under Investigation,Low
+797,Oil and Gas,Phishing,35,8,32,0,4.414567827759448,95.36693658193974,Outdated,Under Investigation,Low
+798,Manufacturing,Phishing,63,5,27,0,40.72263255863025,67.36698129909288,Critical,Under Investigation,Medium
+799,Transportation,DDoS,24,8,17,0,29.872673457452777,85.52961918538142,Outdated,Resolved,Low
+800,Power Plant,Malware,52,6,40,1,52.59341863585389,87.42935210221032,Updated,Resolved,High
+801,Manufacturing,DDoS,60,2,99,0,46.65142536269374,80.58261963416854,Critical,Open,High
+802,Oil and Gas,Phishing,47,9,96,1,27.997335831708373,96.01688927186002,Updated,Open,High
+803,Power Plant,Unauthorized Access,18,7,56,0,10.119948120472046,66.86654893300941,Critical,Under Investigation,Low
+804,Transportation,Unauthorized Access,83,9,83,0,2.0211177476505027,83.50263944802272,Outdated,Open,High
+805,Water Treatment,DDoS,90,4,84,1,27.03457298218138,78.38460885346603,Critical,Resolved,High
+806,Transportation,DDoS,55,3,22,0,50.70141572145626,93.32707575193425,Updated,Open,Low
+807,Power Plant,Unauthorized Access,84,1,38,0,18.867471822778544,74.0666572243553,Outdated,Under Investigation,Low
+808,Water Treatment,Phishing,49,6,64,1,6.124470701874069,79.91838992607596,Outdated,Resolved,High
+809,Oil and Gas,DDoS,52,5,41,0,13.206497325138216,73.6102425502957,Updated,Under Investigation,Low
+810,Power Plant,Malware,16,6,79,0,38.0705779109305,74.25485665649785,Critical,Resolved,Medium
+811,Oil and Gas,DDoS,10,6,76,0,6.872027263972777,69.9790337743963,Critical,Under Investigation,Low
+812,Manufacturing,DDoS,38,4,66,0,8.62953598406397,98.29305388990927,Outdated,Resolved,Low
+813,Water Treatment,Phishing,15,4,36,1,25.45044416409103,72.48676846172333,Updated,Under Investigation,Medium
+814,Power Plant,Equipment Tampering,3,7,70,0,14.012384233452378,87.84333908138099,Updated,Open,Low
+815,Transportation,Malware,97,3,54,0,57.5575579348976,92.62718023277831,Outdated,Under Investigation,High
+816,Transportation,Equipment Tampering,16,7,92,0,38.43310015409087,60.39275992582968,Outdated,Resolved,Medium
+817,Power Plant,Equipment Tampering,15,5,55,0,59.85738378963093,84.41672263490615,Updated,Resolved,Medium
+818,Manufacturing,Phishing,61,4,90,0,53.92692724579673,90.9887961427892,Updated,Resolved,High
+819,Power Plant,Unauthorized Access,46,6,61,0,11.849037767457544,96.55453900146296,Updated,Under Investigation,Medium
+820,Power Plant,Malware,69,4,18,0,52.063383851501385,98.26119994566946,Updated,Under Investigation,Medium
+821,Water Treatment,Malware,71,7,44,1,39.87353542731871,66.72586641643002,Outdated,Under Investigation,High
+822,Manufacturing,Unauthorized Access,29,5,79,0,14.966351782326443,64.88486906925218,Outdated,Under Investigation,Medium
+823,Water Treatment,Unauthorized Access,87,7,25,0,27.64805855241724,90.28710353552484,Updated,Resolved,Medium
+824,Transportation,Malware,94,4,11,0,15.387130734694177,88.3290155293566,Outdated,Resolved,Low
+825,Transportation,Unauthorized Access,2,3,12,0,42.08319085388518,65.82307629449166,Updated,Open,Low
+826,Manufacturing,Unauthorized Access,99,4,49,0,47.25359931935316,61.019458397001934,Critical,Resolved,High
+827,Water Treatment,Unauthorized Access,92,4,76,0,58.55969496360398,99.87231164079346,Updated,Open,High
+828,Oil and Gas,Unauthorized Access,19,5,69,0,55.50771064802267,79.04339045232592,Outdated,Resolved,Medium
+829,Transportation,Malware,69,5,71,1,20.61066667372412,74.8915391207616,Updated,Resolved,High
+830,Water Treatment,Malware,52,9,42,0,9.691079000358956,94.78843785359132,Updated,Open,Medium
+831,Manufacturing,Unauthorized Access,87,5,99,0,50.91947257528928,61.88983281943799,Critical,Resolved,High
+832,Transportation,Malware,43,8,90,0,26.67444967145349,67.09168431631483,Updated,Open,High
+833,Water Treatment,DDoS,83,5,56,0,47.24062558420585,93.43794230636534,Critical,Resolved,High
+834,Oil and Gas,Malware,49,5,91,1,17.911584003023272,78.83646068611169,Critical,Resolved,High
+835,Transportation,DDoS,72,6,9,0,53.54052475044734,98.13940016047204,Outdated,Under Investigation,Medium
+836,Water Treatment,Malware,79,5,35,1,23.00086953947516,91.23573104229324,Critical,Resolved,High
+837,Power Plant,DDoS,43,2,37,0,7.419076827578468,97.14725514536735,Updated,Open,Low
+838,Oil and Gas,DDoS,2,4,64,0,36.762753560332726,88.50477490864225,Outdated,Under Investigation,Low
+839,Oil and Gas,Phishing,89,3,96,0,13.333673197087736,71.58928941381326,Critical,Resolved,High
+840,Manufacturing,Malware,79,6,99,1,41.69548526748427,73.84348702028521,Outdated,Resolved,High
+841,Oil and Gas,Unauthorized Access,76,3,89,0,34.797391784349955,92.52340555920046,Critical,Under Investigation,High
+842,Manufacturing,DDoS,71,5,14,1,1.8866586462362036,92.53270778241728,Critical,Under Investigation,Medium
+843,Manufacturing,DDoS,21,4,18,0,14.892384524047316,87.61464316470094,Outdated,Open,Low
+844,Water Treatment,Unauthorized Access,45,5,58,0,19.350522987629464,64.47687762835763,Outdated,Resolved,Medium
+845,Transportation,Equipment Tampering,62,5,24,0,44.592853735577606,65.66762350058355,Updated,Resolved,Medium
+846,Power Plant,DDoS,74,2,12,0,14.08270426685316,81.43500956552975,Critical,Under Investigation,Low
+847,Manufacturing,DDoS,31,2,90,0,16.27173840802641,65.98996893519498,Updated,Under Investigation,Medium
+848,Water Treatment,Equipment Tampering,56,5,81,0,12.484736123657251,61.90763941375596,Critical,Open,Medium
+849,Manufacturing,Malware,65,7,88,0,51.943147636648696,83.32031501414014,Critical,Resolved,High
+850,Manufacturing,Malware,23,6,77,0,16.76458742547611,74.51229473041971,Critical,Open,Medium
+851,Power Plant,Equipment Tampering,2,2,39,0,4.512740766324707,76.20247591820998,Updated,Under Investigation,Low
+852,Manufacturing,Malware,45,0,30,0,33.2375126994374,94.76071367806529,Outdated,Open,Low
+853,Oil and Gas,DDoS,87,3,16,0,55.42772004432442,85.27510452303241,Updated,Resolved,Medium
+854,Manufacturing,DDoS,53,6,89,0,51.46934496575789,75.65627288262216,Updated,Resolved,High
+855,Oil and Gas,DDoS,99,5,39,0,23.592776533445303,99.02706194212716,Outdated,Under Investigation,Medium
+856,Oil and Gas,Unauthorized Access,94,6,21,0,36.26852233577109,66.22567547027543,Updated,Under Investigation,Medium
+857,Water Treatment,Unauthorized Access,2,5,22,0,51.34905985490804,67.64998177839053,Outdated,Under Investigation,Low
+858,Water Treatment,Equipment Tampering,73,5,1,1,44.287100579071655,82.06575613159977,Critical,Resolved,High
+859,Water Treatment,DDoS,79,6,97,0,48.05816075862516,77.70687094112301,Updated,Open,High
+860,Oil and Gas,Unauthorized Access,51,7,48,0,10.258739886102266,90.80468838408878,Updated,Open,Low
+861,Water Treatment,Phishing,47,2,34,0,47.86977866009993,98.8231148957734,Updated,Under Investigation,Low
+862,Power Plant,DDoS,86,3,63,0,32.65093112640198,97.81380508224042,Critical,Open,High
+863,Manufacturing,DDoS,81,4,4,1,20.350495290375505,73.34055123879591,Critical,Resolved,Medium
+864,Power Plant,Phishing,10,3,78,0,47.637473235435394,96.4853093648389,Critical,Resolved,Medium
+865,Power Plant,Unauthorized Access,26,5,8,0,13.405483999222763,96.72663804363027,Outdated,Under Investigation,Low
+866,Oil and Gas,DDoS,46,4,50,0,41.49176411209103,69.01653239984637,Outdated,Under Investigation,Medium
+867,Power Plant,Unauthorized Access,52,4,100,0,47.69246236101642,65.01353404557972,Outdated,Open,High
+868,Manufacturing,Phishing,10,5,53,0,14.343739034174694,67.61160357645258,Updated,Resolved,Low
+869,Manufacturing,Phishing,34,4,29,0,19.656714124573565,85.87700709592596,Updated,Under Investigation,Low
+870,Water Treatment,DDoS,93,7,98,1,28.73803517310372,62.26912780275396,Critical,Resolved,High
+871,Manufacturing,Unauthorized Access,0,5,56,0,10.977509154321144,68.80747836352921,Updated,Open,Low
+872,Oil and Gas,DDoS,45,3,10,0,58.8285378490029,85.18043409495027,Critical,Open,Low
+873,Transportation,DDoS,77,2,11,1,13.219358168325115,71.72469709678063,Updated,Under Investigation,Medium
+874,Power Plant,Equipment Tampering,23,9,62,0,37.59969741452482,91.49659472882638,Outdated,Resolved,Medium
+875,Water Treatment,Unauthorized Access,88,3,73,1,55.88015276445171,91.09541851362556,Critical,Resolved,High
+876,Transportation,Unauthorized Access,96,8,46,0,43.50150803891172,61.9411782064853,Critical,Under Investigation,High
+877,Manufacturing,Equipment Tampering,34,3,88,0,20.102603295756136,86.51838956687513,Updated,Resolved,Medium
+878,Transportation,Malware,32,4,62,0,11.02638161181882,66.29113731551124,Outdated,Open,Low
+879,Power Plant,Malware,19,4,36,0,1.300452500040345,64.12900682816003,Critical,Open,Low
+880,Manufacturing,DDoS,21,6,63,0,40.39838121680524,93.08816877487864,Critical,Resolved,Medium
+881,Power Plant,Malware,84,6,24,0,48.38823515500916,95.23951186903048,Critical,Open,Medium
+882,Oil and Gas,Malware,44,10,37,0,9.575442942419262,81.98702150566756,Critical,Resolved,Low
+883,Power Plant,Unauthorized Access,74,6,80,0,6.491847522105145,64.29221238436995,Updated,Resolved,High
+884,Manufacturing,Unauthorized Access,30,4,4,1,28.518445127109928,72.58616595959228,Outdated,Open,Low
+885,Transportation,Equipment Tampering,68,5,50,1,7.696771891322591,73.88514966677816,Updated,Open,High
+886,Manufacturing,DDoS,85,8,49,0,24.791810328659743,65.19433891594473,Critical,Under Investigation,High
+887,Oil and Gas,Malware,4,7,15,0,45.61912284334514,76.00988538557307,Updated,Open,Low
+888,Transportation,DDoS,69,8,26,0,14.356905290394618,88.4267312659584,Critical,Under Investigation,Medium
+889,Oil and Gas,Unauthorized Access,76,9,22,1,46.49477290069849,94.510767649367,Outdated,Under Investigation,High
+890,Transportation,Equipment Tampering,33,7,27,1,1.026489644278629,94.4840219307748,Critical,Resolved,Medium
+891,Transportation,Malware,58,6,25,0,26.56710853765293,91.51160665730006,Critical,Under Investigation,Low
+892,Water Treatment,Malware,48,3,12,0,37.86351386004227,82.61015958227799,Outdated,Open,Low
+893,Transportation,DDoS,69,7,29,1,8.904860410050178,61.18558819177273,Outdated,Open,High
+894,Manufacturing,Phishing,26,2,16,0,5.3590138199518,98.39024891638256,Critical,Open,Low
+895,Transportation,Unauthorized Access,60,5,41,0,46.803744670054535,91.36724097364105,Critical,Under Investigation,Medium
+896,Power Plant,Phishing,88,9,56,0,51.91429169779375,73.19508369398913,Critical,Under Investigation,High
+897,Transportation,Unauthorized Access,10,6,75,0,16.884908342999523,72.40740306052963,Updated,Open,Low
+898,Oil and Gas,Unauthorized Access,41,4,46,1,14.661446629288177,69.65646774800128,Outdated,Open,Medium
+899,Power Plant,Equipment Tampering,9,4,98,1,4.889969950777295,74.26600919597493,Updated,Open,High
+900,Water Treatment,Phishing,49,3,65,0,38.13658973816724,94.70813983890464,Outdated,Resolved,Medium
+901,Power Plant,Malware,89,2,91,1,27.245761982796697,62.6674847449559,Critical,Open,High
+902,Transportation,Unauthorized Access,88,5,66,0,37.49534374648928,81.97878217905611,Critical,Open,High
+903,Power Plant,Unauthorized Access,75,2,7,0,25.628760124431917,93.3289535084547,Critical,Resolved,Low
+904,Manufacturing,Unauthorized Access,18,5,26,0,51.9787582495181,65.02954321075534,Critical,Under Investigation,Low
+905,Transportation,Phishing,54,4,34,0,54.66055296958661,84.44726295813194,Outdated,Under Investigation,Medium
+906,Water Treatment,Unauthorized Access,11,4,95,0,41.97052071115789,93.4987906251313,Outdated,Under Investigation,Medium
+907,Water Treatment,Phishing,50,5,24,0,35.05083398627783,82.35352029757533,Critical,Open,Low
+908,Oil and Gas,Equipment Tampering,100,4,59,0,55.09149353310555,61.75818569315924,Updated,Under Investigation,High
+909,Water Treatment,Equipment Tampering,20,8,74,0,17.40046948364462,70.09440295648052,Outdated,Under Investigation,Medium
+910,Oil and Gas,Equipment Tampering,3,6,70,0,24.243906866174743,68.57825839924708,Outdated,Under Investigation,Low
+911,Manufacturing,Unauthorized Access,80,3,65,0,24.691292618344058,67.86458233394198,Updated,Open,Medium
+912,Transportation,Phishing,86,1,59,0,27.67522000648469,77.41675056992156,Critical,Resolved,Medium
+913,Water Treatment,Phishing,98,5,47,1,17.959244866305802,72.08171024167744,Updated,Open,High
+914,Transportation,DDoS,72,3,63,0,5.8494824538268855,65.30098943030964,Outdated,Open,Medium
+915,Water Treatment,Unauthorized Access,23,7,49,1,46.75727637588145,85.96572580404865,Outdated,Open,High
+916,Oil and Gas,DDoS,18,1,87,0,58.43796702233989,62.22547802186702,Outdated,Resolved,Medium
+917,Transportation,Equipment Tampering,38,6,41,1,12.888442143360702,86.65330293413274,Updated,Resolved,Medium
+918,Water Treatment,DDoS,69,5,20,0,57.89467449175158,80.71076948275524,Critical,Under Investigation,Medium
+919,Oil and Gas,Equipment Tampering,48,5,39,0,39.87662848530534,75.01760798479033,Updated,Under Investigation,Medium
+920,Power Plant,Unauthorized Access,15,7,36,0,42.54789825058816,83.46476106211483,Updated,Resolved,Low
+921,Manufacturing,DDoS,1,5,45,0,25.06481782514489,86.14248743791532,Updated,Resolved,Low
+922,Water Treatment,Phishing,95,4,62,0,39.38726359841058,83.34369046953917,Outdated,Open,High
+923,Oil and Gas,Unauthorized Access,56,4,45,0,42.408786504178345,64.40819306447952,Outdated,Resolved,Medium
+924,Manufacturing,Equipment Tampering,17,5,38,0,12.534454088290856,62.72909002510166,Updated,Open,Low
+925,Oil and Gas,DDoS,2,3,33,1,16.33552510011237,88.93385955267084,Updated,Resolved,Low
+926,Power Plant,Unauthorized Access,2,9,19,0,18.357101620969896,79.82519548000273,Critical,Resolved,Low
+927,Water Treatment,DDoS,36,2,96,0,39.76090851228967,82.60130156703693,Updated,Under Investigation,Medium
+928,Oil and Gas,DDoS,67,5,44,0,11.066150379270766,77.82939045324093,Critical,Resolved,Medium
+929,Power Plant,Unauthorized Access,57,5,23,0,52.37999469557488,88.08370026750652,Outdated,Under Investigation,Medium
+930,Water Treatment,Unauthorized Access,22,2,80,0,59.36358697165253,76.42501919131723,Updated,Under Investigation,Medium
+931,Manufacturing,Malware,78,4,43,0,37.45206185168202,76.3163551021323,Outdated,Resolved,Medium
+932,Water Treatment,DDoS,60,7,64,0,29.07630659745868,68.33901615041205,Critical,Open,Medium
+933,Transportation,Unauthorized Access,16,4,56,0,33.36752109490219,64.03239510265323,Updated,Resolved,Low
+934,Power Plant,Equipment Tampering,67,5,14,0,22.973280826337035,99.32990003204368,Outdated,Open,Low
+935,Transportation,Equipment Tampering,6,8,57,0,58.06095099557789,98.75677227131132,Critical,Open,Medium
+936,Power Plant,Malware,3,7,95,0,48.71782861186968,84.64677865301,Critical,Resolved,Medium
+937,Transportation,DDoS,53,5,94,1,15.878376310613415,88.20277020324377,Critical,Resolved,High
+938,Power Plant,DDoS,4,5,88,0,25.16249335491325,74.8456219947644,Updated,Resolved,Low
+939,Oil and Gas,Malware,77,7,84,0,31.17576837832224,91.43415537831774,Outdated,Under Investigation,High
+940,Transportation,Phishing,50,5,64,1,12.441200464603645,82.65556612462153,Critical,Resolved,High
+941,Transportation,Phishing,81,6,42,1,19.36457749364124,83.2729609779292,Critical,Resolved,High
+942,Water Treatment,DDoS,34,5,71,0,3.2150437246678942,60.37778786983005,Updated,Under Investigation,Low
+943,Manufacturing,DDoS,32,6,85,1,57.33272100148972,76.405108974562,Outdated,Under Investigation,High
+944,Water Treatment,Malware,37,6,42,0,19.477138783106703,72.00472495126323,Updated,Resolved,Low
+945,Water Treatment,Malware,76,2,54,0,40.25137087726628,72.35978499978188,Critical,Open,Medium
+946,Transportation,DDoS,21,8,20,0,3.962118887676146,87.39904194867584,Outdated,Resolved,Low
+947,Oil and Gas,Phishing,43,6,76,1,37.43095179641342,83.97586685687176,Updated,Open,High
+948,Oil and Gas,Equipment Tampering,38,6,44,0,15.004161840875009,74.07523816236792,Outdated,Under Investigation,Low
+949,Manufacturing,Equipment Tampering,40,6,29,0,52.86083878000428,75.96650126687716,Outdated,Resolved,Medium
+950,Power Plant,DDoS,72,5,38,0,2.1637562926248064,72.1894717234785,Updated,Open,Low
+951,Transportation,DDoS,37,12,26,0,20.143933272044045,67.84132704649514,Critical,Resolved,Low
+952,Transportation,Phishing,99,4,71,0,42.89622022844549,84.5094188590221,Updated,Under Investigation,High
+953,Oil and Gas,Equipment Tampering,100,7,19,0,25.494784145212183,62.73424860642234,Outdated,Resolved,Medium
+954,Transportation,Unauthorized Access,31,6,36,0,28.27142420829456,80.68791066105635,Outdated,Resolved,Low
+955,Manufacturing,Unauthorized Access,53,3,95,0,6.551154933154754,82.54065761352399,Critical,Open,Medium
+956,Oil and Gas,Equipment Tampering,40,6,52,1,2.900544427270859,93.25380603256926,Updated,Resolved,Medium
+957,Transportation,Phishing,84,2,92,0,39.26970400019287,61.30428816693902,Critical,Open,High
+958,Power Plant,Phishing,38,6,53,1,45.714570628169966,91.73598828551847,Outdated,Under Investigation,High
+959,Transportation,Unauthorized Access,34,6,67,0,16.521836905529447,75.91085254643033,Critical,Resolved,Medium
+960,Transportation,Malware,8,5,100,0,56.31890043590312,70.27806304367977,Updated,Open,Medium
+961,Manufacturing,DDoS,76,5,69,0,15.777429602273056,71.58042783818817,Critical,Resolved,Medium
+962,Water Treatment,Unauthorized Access,32,7,11,0,51.08294248259415,85.8417981603993,Updated,Resolved,Low
+963,Oil and Gas,Unauthorized Access,43,4,66,0,39.45877443907695,82.75875304903896,Updated,Open,Medium
+964,Power Plant,Equipment Tampering,16,2,52,1,52.16526793858132,97.3504733441217,Critical,Open,Medium
+965,Transportation,Phishing,21,4,96,1,9.228500886033968,91.08283763915377,Updated,Under Investigation,High
+966,Water Treatment,Malware,36,2,44,0,16.430922936774742,88.40262953958207,Updated,Under Investigation,Low
+967,Power Plant,Unauthorized Access,8,4,90,1,12.399239204673124,69.85525430090168,Critical,Resolved,High
+968,Water Treatment,Equipment Tampering,90,5,82,0,14.360178249976078,83.33207630155528,Critical,Under Investigation,High
+969,Transportation,Unauthorized Access,52,4,39,0,5.905393156554273,89.30776868919104,Outdated,Resolved,Low
+970,Water Treatment,DDoS,44,8,8,0,52.45936974343368,82.20267485873526,Critical,Resolved,Low
+971,Oil and Gas,DDoS,62,4,39,0,31.029218955233308,86.21163908946896,Updated,Resolved,Medium
+972,Water Treatment,Malware,52,3,21,1,4.447107386494298,77.43155502193491,Critical,Resolved,Medium
+973,Oil and Gas,Equipment Tampering,1,7,63,0,43.69403988215329,91.81494808421472,Outdated,Under Investigation,Low
+974,Water Treatment,DDoS,5,2,63,0,35.1911677105853,92.22643799005247,Outdated,Open,Low
+975,Manufacturing,Malware,12,5,18,0,10.976615332200032,92.10916949115216,Updated,Under Investigation,Low
+976,Power Plant,DDoS,69,6,25,0,56.712821462491085,80.06069559493044,Outdated,Resolved,Medium
+977,Water Treatment,Malware,58,4,17,0,22.94106858357808,92.13379679378464,Updated,Resolved,Low
+978,Power Plant,Equipment Tampering,60,4,84,0,9.336484414233135,60.80039016290687,Updated,Resolved,Medium
+979,Power Plant,Malware,38,1,13,0,58.61281038474297,62.24873388686657,Outdated,Under Investigation,Low
+980,Manufacturing,Malware,18,3,9,1,27.06914215691991,97.33075377562012,Outdated,Open,Low
+981,Oil and Gas,Malware,14,9,86,0,28.602495888168683,68.3891106151542,Updated,Resolved,Medium
+982,Oil and Gas,DDoS,98,4,1,0,25.07497115067254,99.23251944037833,Outdated,Under Investigation,Low
+983,Oil and Gas,Equipment Tampering,98,6,67,1,31.17666161050147,71.90463613575741,Critical,Open,High
+984,Water Treatment,Equipment Tampering,89,9,4,0,32.92819792560814,62.88776435559848,Critical,Under Investigation,Medium
+985,Transportation,Equipment Tampering,58,3,90,1,22.62520372215716,66.0906162517216,Updated,Resolved,High
+986,Oil and Gas,Phishing,16,3,81,0,34.92920812506509,86.41192513777995,Updated,Open,Medium
+987,Oil and Gas,DDoS,90,3,99,0,1.8004750038457802,73.80074074364904,Outdated,Open,High
+988,Transportation,Equipment Tampering,60,4,45,0,12.00483699115886,63.16688485231945,Updated,Open,Low
+989,Power Plant,Phishing,58,5,100,0,40.465957885194136,63.75662781646605,Critical,Resolved,High
+990,Manufacturing,Phishing,98,12,65,0,23.729397645015943,82.98907590180171,Updated,Resolved,High
+991,Oil and Gas,Unauthorized Access,76,5,76,0,31.58537066767979,60.146114144234936,Outdated,Resolved,High
+992,Water Treatment,DDoS,57,3,26,0,38.57850611472154,75.9125826552943,Critical,Under Investigation,Low
+993,Power Plant,Malware,29,6,82,0,49.86423070527908,83.43996889369758,Updated,Open,High
+994,Manufacturing,Unauthorized Access,49,4,77,0,45.17688860251583,88.22339204091134,Critical,Resolved,High
+995,Oil and Gas,DDoS,3,6,36,0,17.720869638473282,91.0604659376598,Critical,Under Investigation,Low
+996,Water Treatment,Equipment Tampering,30,7,81,1,19.68429112074914,81.41695152214959,Updated,Open,High
+997,Manufacturing,DDoS,49,5,11,1,11.507404929392486,66.30785412311795,Outdated,Resolved,Medium
+998,Power Plant,Malware,39,4,77,0,39.26694228613773,73.54769959134835,Outdated,Under Investigation,Medium
+999,Oil and Gas,Phishing,74,4,1,0,2.091224754389366,70.33655249142431,Outdated,Under Investigation,Low
+1000,Power Plant,Unauthorized Access,74,11,93,0,13.976452621726985,85.19383401165797,Critical,Under Investigation,High
